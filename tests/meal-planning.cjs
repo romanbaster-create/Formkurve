@@ -38,7 +38,7 @@ for(const daily of [1450,1630,2140,3000]){
      assert(option.parts[0].factor<=1/main.serv+1e-8,'main never enlarged');
      assert.equal(option.parts.some(p=>p.role==='side'),salad,'salad preference respected');
      for(const part of option.parts){
-      assert(part.factor>0);if(part.role!=='main')assert(part.g<=200+1e-8,'small side/add-on');
+      assert(part.factor>0);if(part.role==='dessert')assert(!part.r.ing.some(e=>/hähnchen|pute|thunfisch|lachs|rind|schwein|schinken|garnelen|kabeljau|eiklar|eigelb|ganze eier|^ei(?:,|$)/i.test(e.n)),'supplement is a simple dairy dish');if(part.role!=='main')assert(part.g<=200+1e-8,'small side/add-on');
       assert(part.factor<=1/part.r.serv+1e-8,'no hidden enlargement');
      }
      assert(Math.abs(option.p-option.parts.reduce((a,p)=>a+recTotals(p.r).p*p.factor,0))<1e-8);
@@ -51,6 +51,7 @@ for(const daily of [1450,1630,2140,3000]){
 }
 dailyK=2140;dailyP=165;
 const main=recipes.find(r=>r.n==='Kabeljau-Garnelen-Pfanne mit Gemüse und Skyr');
+assert.equal(mealPlanningState(day,'d').proteinTarget,49.5,'missing earlier logs never inflate dinner protein target');
 let state=mealPlanningState(day,'l');
 let option=mealCombinationOptions(main,state,true,true)[0];assert(option);assert(option.parts.some(p=>p.role==='side'));
 const result=saveMealCombination(option,state);assert(result.ok);assert(result.rows.length>=2);

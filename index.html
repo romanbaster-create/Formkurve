@@ -17624,7 +17624,7 @@ function openCook(r, pre){
       <button type="button" class="link" id="ck-discard">Kochentwurf verwerfen</button></div>`,
     onOpen: sh => {
       $(".r", sh).style.visibility = "hidden"; sh._recipe = r; let iaOpen = -1;
-      const combine=$("#ck-combine",sh);if(combine)combine.onclick=()=>openMealBuilder(r,{day:whenDay(wst),meal:wst.m});
+      const combine=$("#ck-combine",sh);if(combine)combine.onclick=()=>openMealBuilder(ckPlan().rr,{day:whenDay(wst),meal:wst.m});
       const snapshot = () => ({
         wst:{o:wst.o,m:wst.m,planId:wst.planId,recipePortion:wst.recipePortion}, date:whenDay(wst),
         planStamp:K.plan[wst.planId]?.t, counts:people.map(x => x.c), portions:Object.fromEntries(people.map(x => [x.n,x.c])),
@@ -18419,10 +18419,9 @@ function mealPlanningState(day,meal,recipes){
   const pending=pendingNutrition(day,P().person,recipes);
   const planned=pending.reduce((a,x)=>({k:a.k+x.k,p:a.p+x.p}),{k:0,p:0});
   const remainingP=Math.max(0,goals.p-logged.p-planned.p);
-  const afterCurrent=MEALS.slice(Math.max(0,MEALS.findIndex(x=>x[0]===meal)));
-  const open=afterCurrent.filter(([m])=>m===meal||(!(logged.m[m]?.k>0)&&!pending.some(x=>x.m===m)));
-  const weights=open.reduce((a,[m])=>a+MEAL_SHARE[m],0)||MEAL_SHARE[meal];
-  const proteinTarget=remainingP*(MEAL_SHARE[meal]/weights);
+  const inMealProtein=(logged.m[meal]?.p||0)+pending.filter(x=>x.m===meal).reduce((sum,x)=>sum+x.p,0);
+  // Missing earlier logs must not create a forced catch-up portion at dinner.
+  const proteinTarget=Math.min(remainingP,Math.max(0,goals.p*MEAL_SHARE[meal]-inMealProtein));
   return {day,meal,recipes,goals,logged,pending,planned,remainingP,proteinTarget,
     available:unplannedMealAvailable(day,meal,P().person,mealBudget(day,meal).left,recipes)};
 }
@@ -18436,8 +18435,12 @@ function mealCombinationOptions(main,state,wantSalad=true,allowExtra=true){
   if(!(mt.k>0))return [];
   const all=[...state.recipes.values()];
   const salads=all.filter(r=>r.n!==main.n&&r.tags?.includes('beilagensalate')&&!recipePlanAt(r.n,state.day,state.meal));
-  const extras=all.filter(r=>r.n!==main.n&&['f','s'].includes(r.cat)&&/skyr|quark|hüttenkäse/i.test(r.n)&&
-    !/shake|smoothie|whey/i.test(r.n)&&!recipePlanAt(r.n,state.day,state.meal));
+  const extras=all.filter(r=>{
+    if(r.n===main.n||!['f','s'].includes(r.cat)||!/skyr|quark|hüttenkäse/i.test(r.n)||/shake|smoothie/i.test(r.n)||recipePlanAt(r.n,state.day,state.meal))return false;
+    if(r.ing.some(e=>/hähnchen|pute|thunfisch|lachs|rind|schwein|schinken|garnelen|kabeljau|eiklar|eigelb|ganze eier|^ei(?:,|$)/i.test(e.n)))return false;
+    const t=recTotals(r),dairy=r.ing.filter(e=>/quark|skyr|hüttenkäse|körniger frischkäse/i.test(e.n)).reduce((sum,e)=>sum+e.g,0);
+    return dairy>=t.g*.5 && t.k>0 && t.p/t.k>=.09;
+  });
   const sideChoices=wantSalad?salads.map(r=>{const t=recTotals(r);return scaledMealPart(r,Math.min(1/Math.max(1,r.serv||1),200/Math.max(1,t.g)),'side');}):[null];
   const options=[];
   for(const side of sideChoices){
