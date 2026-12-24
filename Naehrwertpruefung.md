@@ -1,3 +1,5 @@
+> Historisches Prüfprotokoll früherer Rezeptimporte. Aussagen zu gegart gewogenen Zutaten beschreiben den damaligen Stand vor der Rohgewicht-Umstellung. Die aktuellen 30 High-Protein-Fassungen sind separat in High-Protein-30_Pruefung.md dokumentiert.
+
 # Nährwertprüfung der neuen ITOGO-Rezepte
 
 Die Werte sind Schätzungen für die angegebenen Zutaten, Marken können abweichen. Jede Zutat wird mit ihrem Gewicht und einem typischen Referenzwert pro 100 g berechnet. Erst nach Addition und Teilung durch die Portionszahl wird gerundet. Geflügel ist je nach Rezept ausdrücklich roh oder gegart erfasst, Reis immer gekocht. Für 100 g fertiges Gericht zählt das tatsächlich gewogene Gesamtgewicht nach dem Garen. Gewürze nach Geschmack und optionaler zusätzlicher Zucker sind nicht eingerechnet.
