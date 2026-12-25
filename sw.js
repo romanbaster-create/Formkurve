@@ -1,5 +1,5 @@
 // ITOGO – Offline-Cache. Version erhöhen, wenn sich index.html ändert.
-const CACHE = "itogo-v92-aussie-fitness-24";
+const CACHE = "itogo-v93-aussie-recipe-categories";
 const DATA = "itogo-data-v1"; // Produktdatenbank (pdb-…) und Bilder-Pakete (img-…) bleiben über App-Updates erhalten
 const FILES = ["./aussie-art-6f25b7f9a3d8.png","./hp-more-67e695187391.png","./hp-art-f018e5156aea.png","./", "./index.html", "./manifest.webmanifest", "./icon-180.png", "./icon-192.png", "./icon-512.png", "./zxing.min.js", "./koch.html", "./koch.webmanifest", "./koch-180.png", "./koch-192.png", "./koch-512.png"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });

@@ -20,7 +20,7 @@ for(const name of ['recTotals','normalPortionKcal','highProteinSourceHTML','gene
 vm.runInContext(code,ctx);
 vm.runInContext(`
 const original=JSON.stringify(recipes);
-assert.equal(recipes.length,24);assert.equal(new Set([...old,...more,...recipes].map(r=>r.n)).size,70);
+assert.equal(recipes.length,24);assert(recipes[0].tags.includes('wraps')&&!recipes[0].tags.includes('pasta'));assert(recipes.filter(r=>r.tags.includes('pasta')).every(r=>r.ing.some(e=>/Nudeln/.test(e.n))));assert.equal(new Set([...old,...more,...recipes].map(r=>r.n)).size,70);
 assert.equal(new Set([...old,...more,...recipes].map(r=>r.hpSource.url.replace('/p/','/reel/').split('/').filter(Boolean).at(-1))).size,70,'no source duplicated in sourced collections');
 assert.equal(recipes.filter(r=>r.cat==='s').length,4);assert.equal(recipes.filter(r=>recMatch(r,'high protein')).length,18);
 assert.equal(allRecipes().filter(r=>recMatch(r,'aussiefitness')).length,33);
@@ -52,5 +52,5 @@ assert(html.includes('HIGH_PROTEIN_MORE,AUSSIE_RECIPES,BEEF_RECIPES'));
 assert(html.includes('recCat === "aussiefitness" ? AUSSIE_SUB : REC_SUB'));
 assert(html.includes('recF === "aussie-dessert") lsSet(browseKey("protein"),0)'));
 assert(html.includes('if(key==="aussiefitness"&&!imgGet("c:"+key))return recipePhotoHTML'));
-const sw=fs.readFileSync(path.join(root,'sw.js'),'utf8');assert(sw.includes('itogo-v92-aussie-fitness-24'));assert(sw.includes('./aussie-art-6f25b7f9a3d8.png'));
+const sw=fs.readFileSync(path.join(root,'sw.js'),'utf8');assert(sw.includes('itogo-v93-aussie-recipe-categories'));assert(sw.includes('./aussie-art-6f25b7f9a3d8.png'));
 console.log('PASS: 69 source posts, 24 new recipes, no duplicate sources; 18 >60g meals, two normal smaller pizzas/calzoni and four small desserts; raw weights, whole eggs, DE/RU, photo coordinates, user photo priority, numeric filters, creator categories, immutable data and offline image.');

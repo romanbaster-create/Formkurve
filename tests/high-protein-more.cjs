@@ -47,7 +47,7 @@ assert.equal(JSON.stringify(recipes),original);
 `,ctx);
 assert(html.includes('HIGH_PROTEIN_COLLECTION,HIGH_PROTEIN_MORE,AUSSIE_RECIPES,BEEF_RECIPES'));
 assert(html.includes('["hp-neu-dezember","🆕 Neu: 16 Rezepte"]'));
-const sw=fs.readFileSync(path.join(root,'sw.js'),'utf8');assert(sw.includes('itogo-v92-aussie-fitness-24'));
+const sw=fs.readFileSync(path.join(root,'sw.js'),'utf8');assert(sw.includes('itogo-v93-aussie-recipe-categories'));
 for(const f of fs.readdirSync(root).filter(n=>/^hp-(art|more)-.*\.png$/.test(n)))assert(sw.includes('./'+f));
 assert.deepEqual(recipes,JSON.parse(fs.readFileSync(path.join(root,'High-Protein-16_Rezepte.json'),'utf8')));
 console.log('PASS: 16 distinct recipes from 5 sources; >60g protein, 500–725 kcal, raw ingredients, whole eggs, DE/RU, photo coordinates, own photo priority, safe links, offline assets and bounded portions.');
