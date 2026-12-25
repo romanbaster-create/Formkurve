@@ -1,0 +1,2753 @@
+[
+  {
+    "n": "Fenchel-Hackbällchen mit Bohnenpasta",
+    "cat": "h",
+    "min": 35,
+    "serv": 2,
+    "base": true,
+    "tags": [
+      "high protein",
+      "hp-neu-dezember",
+      "meal prep",
+      "hp-schwein",
+      "pasta"
+    ],
+    "proteinMeal": "l",
+    "ing": [
+      {
+        "n": "Schweinehack, mager, roh",
+        "g": 440,
+        "k100": 143,
+        "p100": 21,
+        "c100": 0,
+        "f100": 6.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Nudeln, roh",
+        "g": 80,
+        "k100": 350,
+        "p100": 13,
+        "c100": 70,
+        "f100": 1.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Weiße Bohnen, Dose, abgetropft",
+        "g": 140,
+        "k100": 91,
+        "p100": 6,
+        "c100": 12,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Milch 1,5 %",
+        "g": 160,
+        "k100": 47,
+        "p100": 3.4,
+        "c100": 4.9,
+        "f100": 1.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Parmesan",
+        "g": 30,
+        "k100": 402,
+        "p100": 32,
+        "c100": 0,
+        "f100": 30,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Erbsen (TK)",
+        "g": 80,
+        "k100": 75,
+        "p100": 5.5,
+        "c100": 11,
+        "f100": 0.6,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Spinat",
+        "g": 80,
+        "k100": 23,
+        "p100": 2.9,
+        "c100": 0.6,
+        "f100": 0.4,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Zwiebel",
+        "g": 50,
+        "k100": 40,
+        "p100": 1.1,
+        "c100": 7.6,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Knoblauch",
+        "g": 8,
+        "k100": 149,
+        "p100": 6.4,
+        "c100": 28,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Tomatenmark",
+        "g": 20,
+        "k100": 82,
+        "p100": 4.3,
+        "c100": 14,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Olivenöl",
+        "g": 6,
+        "k100": 884,
+        "p100": 0,
+        "c100": 0,
+        "f100": 100,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Zitronensaft",
+        "g": 16,
+        "k100": 22,
+        "p100": 0.4,
+        "c100": 2.5,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Fenchelsamen",
+        "g": 2,
+        "k100": 345,
+        "p100": 16,
+        "c100": 13,
+        "f100": 15,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Oregano, getrocknet",
+        "g": 1.0,
+        "k100": 265,
+        "p100": 9,
+        "c100": 27,
+        "f100": 4,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Salz",
+        "g": 1.4,
+        "k100": 0,
+        "p100": 0,
+        "c100": 0,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Schwarzer Pfeffer, gemahlen",
+        "g": 0.4,
+        "k100": 251,
+        "p100": 10,
+        "c100": 38,
+        "f100": 3,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Hack mit zerstoßenem Fenchel, Oregano, Salz und Pfeffer würzen. Kleine, flache Bällchen formen und im Öl rundherum braten, bis sie innen durchgegart sind. Herausnehmen.",
+      "Zwiebel und Knoblauch hacken und im Bratensatz anschwitzen. Tomatenmark kurz mitrösten. Milch und etwas Wasser zugeben und aufkochen.",
+      "Die trocken abgewogene Pasta einrühren. Zugedeckt nach Packungszeit garen; regelmäßig rühren und bei Bedarf schluckweise Wasser ergänzen.",
+      "Abgetropfte Bohnen, Erbsen und Bällchen zugeben und heiß werden lassen. Spinat zusammenfallen lassen. Parmesan und Zitronensaft unterrühren und auf die geplanten Portionen verteilen."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt zwei normale Referenzportionen. Rohzutaten vor dem Garen wiegen; Dosenware abgetropft. Die App verkleinert die Portion bei kleinerem Mahlzeitenbudget.",
+    "hpSource": {
+      "profile": "The Meal Prep Manual",
+      "label": "The Meal Prep Manual",
+      "url": "https://mealprepmanual.com/creamy-sausage-white-bean-pasta/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Variante: Mageres Schweinehack statt Wurst, mehr Fleisch pro Portion und weniger Pasta und Öl. Alle Nährwerte sind aus den hier hinterlegten Rohzutaten neu berechnet.",
+      "adaptationRu": "Собственная версия ITOGO: состав и размер порции изменены; пищевая ценность заново рассчитана по указанным ингредиентам."
+    },
+    "nutritionRevision": "hp-2026-12-25-v1"
+  },
+  {
+    "n": "Mediterranes Rinderhack mit Dillreis und Joghurtsauce",
+    "cat": "h",
+    "min": 30,
+    "serv": 2,
+    "base": true,
+    "tags": [
+      "high protein",
+      "hp-neu-dezember",
+      "meal prep",
+      "hp-rind",
+      "bowls"
+    ],
+    "proteinMeal": "l",
+    "ing": [
+      {
+        "n": "Rinderhack, mager 5 %",
+        "g": 460,
+        "k100": 137,
+        "p100": 21.4,
+        "c100": 0,
+        "f100": 5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Reis, roh",
+        "g": 80,
+        "k100": 356,
+        "p100": 7,
+        "c100": 79,
+        "f100": 0.7,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Griechischer Joghurt 0 %",
+        "g": 200,
+        "k100": 59,
+        "p100": 10,
+        "c100": 3.6,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Karotte",
+        "g": 120,
+        "k100": 41,
+        "p100": 0.9,
+        "c100": 6.8,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Zucchini",
+        "g": 140,
+        "k100": 19,
+        "p100": 1.6,
+        "c100": 2,
+        "f100": 0.4,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Zwiebel",
+        "g": 60,
+        "k100": 40,
+        "p100": 1.1,
+        "c100": 7.6,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Knoblauch",
+        "g": 8,
+        "k100": 149,
+        "p100": 6.4,
+        "c100": 28,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Dill",
+        "g": 10,
+        "k100": 43,
+        "p100": 3.5,
+        "c100": 4.9,
+        "f100": 1.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Zitronensaft",
+        "g": 24,
+        "k100": 22,
+        "p100": 0.4,
+        "c100": 2.5,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Olivenöl",
+        "g": 8,
+        "k100": 884,
+        "p100": 0,
+        "c100": 0,
+        "f100": 100,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Kreuzkümmel, gemahlen",
+        "g": 2,
+        "k100": 375,
+        "p100": 18,
+        "c100": 34,
+        "f100": 22,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Paprikapulver",
+        "g": 2,
+        "k100": 282,
+        "p100": 14,
+        "c100": 19,
+        "f100": 13,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Oregano, getrocknet",
+        "g": 1.0,
+        "k100": 265,
+        "p100": 9,
+        "c100": 27,
+        "f100": 4,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Salz",
+        "g": 1.4,
+        "k100": 0,
+        "p100": 0,
+        "c100": 0,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Schwarzer Pfeffer, gemahlen",
+        "g": 0.4,
+        "k100": 251,
+        "p100": 10,
+        "c100": 38,
+        "f100": 3,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Den trocken abgewogenen Reis nach Packungsangabe in Wasser garen. Karotte, Zucchini und Zwiebel klein würfeln.",
+      "Gemüse in der Hälfte des Öls anbraten und mit wenig Wasser bissfest dünsten. Mit Reis und der Hälfte des gehackten Dills mischen.",
+      "Hack im restlichen Öl kräftig anbraten, dabei zerteilen und vollständig durchgaren. Kreuzkümmel, Paprika, Oregano, Salz, Pfeffer und etwas Zitronensaft zufügen.",
+      "Joghurt mit fein geriebenem Knoblauch, restlichem Dill und Zitronensaft verrühren. Reis und Hack aufteilen, Sauce separat dazugeben."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt zwei normale Referenzportionen. Rohzutaten vor dem Garen wiegen; Dosenware abgetropft. Die App verkleinert die Portion bei kleinerem Mahlzeitenbudget.",
+    "hpSource": {
+      "profile": "The Meal Prep Manual",
+      "label": "The Meal Prep Manual",
+      "url": "https://mealprepmanual.com/mediterranean-spiced-beef/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Variante: 5-%-Rinderhack und größere Joghurtportion; trockener Reis statt gekochter Mengenangabe. Alle Nährwerte sind aus den hier hinterlegten Rohzutaten neu berechnet.",
+      "adaptationRu": "Собственная версия ITOGO: состав и размер порции изменены; пищевая ценность заново рассчитана по указанным ингредиентам."
+    },
+    "nutritionRevision": "hp-2026-12-25-v1"
+  },
+  {
+    "n": "Koriander-Limetten-Hähnchen mit Süßkartoffel und Reis",
+    "cat": "h",
+    "min": 40,
+    "serv": 2,
+    "base": true,
+    "tags": [
+      "high protein",
+      "hp-neu-dezember",
+      "meal prep",
+      "hp-huhn",
+      "bowls"
+    ],
+    "proteinMeal": "l",
+    "ing": [
+      {
+        "n": "Hähnchenbrust, roh",
+        "g": 440,
+        "k100": 110,
+        "p100": 23,
+        "c100": 0,
+        "f100": 2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Reis, roh",
+        "g": 60,
+        "k100": 356,
+        "p100": 7,
+        "c100": 79,
+        "f100": 0.7,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Süßkartoffel, roh",
+        "g": 160,
+        "k100": 86,
+        "p100": 1.6,
+        "c100": 17,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Brokkoli",
+        "g": 180,
+        "k100": 34,
+        "p100": 2.8,
+        "c100": 2.7,
+        "f100": 0.4,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Griechischer Joghurt 0 %",
+        "g": 200,
+        "k100": 59,
+        "p100": 10,
+        "c100": 3.6,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Koriandergrün",
+        "g": 12,
+        "k100": 23,
+        "p100": 2.1,
+        "c100": 0.9,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Frühlingszwiebel",
+        "g": 20,
+        "k100": 32,
+        "p100": 1.8,
+        "c100": 4.7,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Jalapeño",
+        "g": 8,
+        "k100": 29,
+        "p100": 0.9,
+        "c100": 3.7,
+        "f100": 0.4,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Limettensaft",
+        "g": 30,
+        "k100": 25,
+        "p100": 0.4,
+        "c100": 3,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Knoblauch",
+        "g": 6,
+        "k100": 149,
+        "p100": 6.4,
+        "c100": 28,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Olivenöl",
+        "g": 8,
+        "k100": 884,
+        "p100": 0,
+        "c100": 0,
+        "f100": 100,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Paprikapulver",
+        "g": 2,
+        "k100": 282,
+        "p100": 14,
+        "c100": 19,
+        "f100": 13,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Salz",
+        "g": 1.4,
+        "k100": 0,
+        "p100": 0,
+        "c100": 0,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Schwarzer Pfeffer, gemahlen",
+        "g": 0.4,
+        "k100": 251,
+        "p100": 10,
+        "c100": 38,
+        "f100": 3,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Ofen auf 200 °C Ober-/Unterhitze vorheizen. Süßkartoffel klein würfeln und mit der Hälfte des Öls und etwas Salz 15 Minuten backen.",
+      "Hähnchen in Streifen schneiden, mit restlichem Öl, Paprika, Pfeffer, etwas Limettensaft und Knoblauch mischen. Mit Brokkoli aufs Blech geben und weitere 18–22 Minuten backen, bis das Hähnchen vollständig durchgegart ist.",
+      "Den trocken abgewogenen Reis währenddessen nach Packungsangabe in Wasser garen.",
+      "Joghurt mit Koriander, Frühlingszwiebel, entkernter Jalapeño und restlichem Limettensaft pürieren. Alles nach geplanter Portionszahl anrichten, Sauce separat halten."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt zwei normale Referenzportionen. Rohzutaten vor dem Garen wiegen; Dosenware abgetropft. Die App verkleinert die Portion bei kleinerem Mahlzeitenbudget.",
+    "hpSource": {
+      "profile": "The Meal Prep Manual",
+      "label": "The Meal Prep Manual",
+      "url": "https://mealprepmanual.com/creamy-cilantro-lime-chicken-bowls/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Variante: Brust statt Keule, mehr Joghurtsauce und kleinere Reisbeilage; Reis trocken abgewogen. Alle Nährwerte sind aus den hier hinterlegten Rohzutaten neu berechnet.",
+      "adaptationRu": "Собственная версия ITOGO: состав и размер порции изменены; пищевая ценность заново рассчитана по указанным ингредиентам."
+    },
+    "nutritionRevision": "hp-2026-12-25-v1"
+  },
+  {
+    "n": "Knusprige Chili-Rindfleisch-Nudeln",
+    "cat": "h",
+    "min": 35,
+    "serv": 2,
+    "base": true,
+    "tags": [
+      "high protein",
+      "hp-neu-dezember",
+      "meal prep",
+      "hp-rind",
+      "pasta"
+    ],
+    "proteinMeal": "l",
+    "ing": [
+      {
+        "n": "Rinderhack, mager 5 %",
+        "g": 500,
+        "k100": 137,
+        "p100": 21.4,
+        "c100": 0,
+        "f100": 5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Nudeln, roh",
+        "g": 90,
+        "k100": 350,
+        "p100": 13,
+        "c100": 70,
+        "f100": 1.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Brokkoli",
+        "g": 130,
+        "k100": 34,
+        "p100": 2.8,
+        "c100": 2.7,
+        "f100": 0.4,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Weißkohl, roh",
+        "g": 120,
+        "k100": 25,
+        "p100": 1.3,
+        "c100": 3.3,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Karotte",
+        "g": 80,
+        "k100": 41,
+        "p100": 0.9,
+        "c100": 6.8,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Frühlingszwiebel",
+        "g": 30,
+        "k100": 32,
+        "p100": 1.8,
+        "c100": 4.7,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Knoblauch",
+        "g": 8,
+        "k100": 149,
+        "p100": 6.4,
+        "c100": 28,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Gochujang-Paste",
+        "g": 24,
+        "k100": 200,
+        "p100": 4,
+        "c100": 38,
+        "f100": 2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Sojasauce",
+        "g": 24,
+        "k100": 53,
+        "p100": 8.1,
+        "c100": 4.9,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Austernsauce",
+        "g": 20,
+        "k100": 70,
+        "p100": 1.4,
+        "c100": 15,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Honig",
+        "g": 10,
+        "k100": 304,
+        "p100": 0.3,
+        "c100": 82,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Olivenöl",
+        "g": 8,
+        "k100": 884,
+        "p100": 0,
+        "c100": 0,
+        "f100": 100,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Paprikapulver",
+        "g": 2,
+        "k100": 282,
+        "p100": 14,
+        "c100": 19,
+        "f100": 13,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Schwarzer Pfeffer, gemahlen",
+        "g": 0.4,
+        "k100": 251,
+        "p100": 10,
+        "c100": 38,
+        "f100": 3,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Die trocken gewogenen Nudeln nach Packungsangabe garen, etwas Kochwasser auffangen. Gemüse und Frühlingszwiebeln fein schneiden.",
+      "Hack im heißen Öl flach verteilen und kräftig bräunen. Wenden, zerkleinern und vollständig durchgaren. Mit Paprika und Pfeffer würzen, dann herausnehmen.",
+      "Brokkoli, Karotte und Kohl im Bratensatz einige Minuten braten. Knoblauch und den weißen Teil der Frühlingszwiebel zugeben.",
+      "Gochujang, Soja- und Austernsauce mit Honig und etwas Kochwasser verrühren. Mit Nudeln und Hack zum Gemüse geben, heiß durchschwenken und mit dem grünen Teil der Frühlingszwiebel bestreuen."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt zwei normale Referenzportionen. Rohzutaten vor dem Garen wiegen; Dosenware abgetropft. Die App verkleinert die Portion bei kleinerem Mahlzeitenbudget.",
+    "hpSource": {
+      "profile": "The Meal Prep Manual",
+      "label": "The Meal Prep Manual",
+      "url": "https://mealprepmanual.com/crispy-chili-beef-noodles/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Variante: Mageres 5-%-Hack, angepasste Fleischmenge und weniger Öl und Honig. Alle Nährwerte sind aus den hier hinterlegten Rohzutaten neu berechnet.",
+      "adaptationRu": "Собственная версия ITOGO: состав и размер порции изменены; пищевая ценность заново рассчитана по указанным ингредиентам."
+    },
+    "nutritionRevision": "hp-2026-12-25-v1"
+  },
+  {
+    "n": "Taco-Makkaroni mit Rinderhack und Käse",
+    "cat": "h",
+    "min": 35,
+    "serv": 2,
+    "base": true,
+    "tags": [
+      "high protein",
+      "hp-neu-dezember",
+      "meal prep",
+      "hp-rind",
+      "pasta"
+    ],
+    "proteinMeal": "l",
+    "ing": [
+      {
+        "n": "Rinderhack, mager 5 %",
+        "g": 440,
+        "k100": 137,
+        "p100": 21.4,
+        "c100": 0,
+        "f100": 5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Nudeln, roh",
+        "g": 90,
+        "k100": 350,
+        "p100": 13,
+        "c100": 70,
+        "f100": 1.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Reibekäse light",
+        "g": 70,
+        "k100": 264,
+        "p100": 28,
+        "c100": 2,
+        "f100": 16,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Milch 1,5 %",
+        "g": 120,
+        "k100": 47,
+        "p100": 3.4,
+        "c100": 4.9,
+        "f100": 1.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Passierte Tomaten",
+        "g": 200,
+        "k100": 32,
+        "p100": 1.4,
+        "c100": 5,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Paprika",
+        "g": 180,
+        "k100": 27,
+        "p100": 1,
+        "c100": 4.5,
+        "f100": 0.3,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Frühlingszwiebel",
+        "g": 30,
+        "k100": 32,
+        "p100": 1.8,
+        "c100": 4.7,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Knoblauch",
+        "g": 6,
+        "k100": 149,
+        "p100": 6.4,
+        "c100": 28,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Olivenöl",
+        "g": 6,
+        "k100": 884,
+        "p100": 0,
+        "c100": 0,
+        "f100": 100,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Kreuzkümmel, gemahlen",
+        "g": 2,
+        "k100": 375,
+        "p100": 18,
+        "c100": 34,
+        "f100": 22,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Paprikapulver",
+        "g": 3.0,
+        "k100": 282,
+        "p100": 14,
+        "c100": 19,
+        "f100": 13,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Chiliflocken",
+        "g": 0.6,
+        "k100": 282,
+        "p100": 12,
+        "c100": 29,
+        "f100": 14,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Salz",
+        "g": 1.4,
+        "k100": 0,
+        "p100": 0,
+        "c100": 0,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Paprika würfeln, Frühlingszwiebel in Ringe schneiden. Hack im Öl kräftig anbraten, zerteilen und vollständig durchgaren.",
+      "Paprika, den weißen Teil der Frühlingszwiebel und gehackten Knoblauch zufügen. Mit Kreuzkümmel, Paprika und Chili kurz anrösten.",
+      "Passierte Tomaten, die trocken gewogenen Makkaroni und ausreichend Wasser zum knappen Bedecken zugeben. Zugedeckt nach Packungszeit garen, zwischendurch rühren und Wasser nachgießen.",
+      "Milch unterrühren, kurz erhitzen und den Herd ausschalten. Käse darin schmelzen lassen, mit Salz abschmecken und mit grünen Zwiebelringen servieren."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt zwei normale Referenzportionen. Rohzutaten vor dem Garen wiegen; Dosenware abgetropft. Die App verkleinert die Portion bei kleinerem Mahlzeitenbudget.",
+    "hpSource": {
+      "profile": "The Meal Prep Manual",
+      "label": "The Meal Prep Manual",
+      "url": "https://mealprepmanual.com/taco-mac/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Variante: 5-%-Hack, Light-Käse und weniger trockene Pasta als im Original. Alle Nährwerte sind aus den hier hinterlegten Rohzutaten neu berechnet.",
+      "adaptationRu": "Собственная версия ITOGO: состав и размер порции изменены; пищевая ценность заново рассчитана по указанным ингредиентам."
+    },
+    "nutritionRevision": "hp-2026-12-25-v1"
+  },
+  {
+    "n": "Honig-Limetten-Steak-Bowl mit schwarzen Bohnen",
+    "cat": "h",
+    "min": 35,
+    "serv": 2,
+    "base": true,
+    "tags": [
+      "high protein",
+      "hp-neu-dezember",
+      "meal prep",
+      "hp-rind",
+      "bowls"
+    ],
+    "proteinMeal": "l",
+    "ing": [
+      {
+        "n": "Rinderhüftsteak, roh",
+        "g": 440,
+        "k100": 150,
+        "p100": 22,
+        "c100": 0,
+        "f100": 6.9,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Reis, roh",
+        "g": 70,
+        "k100": 356,
+        "p100": 7,
+        "c100": 79,
+        "f100": 0.7,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Schwarze Bohnen, Dose, abgetropft",
+        "g": 160,
+        "k100": 100,
+        "p100": 7,
+        "c100": 13,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Griechischer Joghurt 0 %",
+        "g": 120,
+        "k100": 59,
+        "p100": 10,
+        "c100": 3.6,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Mais, abgetropft",
+        "g": 70,
+        "k100": 79,
+        "p100": 2.9,
+        "c100": 12.4,
+        "f100": 1.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Paprika",
+        "g": 140,
+        "k100": 27,
+        "p100": 1,
+        "c100": 4.5,
+        "f100": 0.3,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Koriandergrün",
+        "g": 10,
+        "k100": 23,
+        "p100": 2.1,
+        "c100": 0.9,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Frühlingszwiebel",
+        "g": 20,
+        "k100": 32,
+        "p100": 1.8,
+        "c100": 4.7,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Jalapeño",
+        "g": 8,
+        "k100": 29,
+        "p100": 0.9,
+        "c100": 3.7,
+        "f100": 0.4,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Limettensaft",
+        "g": 30,
+        "k100": 25,
+        "p100": 0.4,
+        "c100": 3,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Sojasauce",
+        "g": 16,
+        "k100": 53,
+        "p100": 8.1,
+        "c100": 4.9,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Honig",
+        "g": 10,
+        "k100": 304,
+        "p100": 0.3,
+        "c100": 82,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Olivenöl",
+        "g": 8,
+        "k100": 884,
+        "p100": 0,
+        "c100": 0,
+        "f100": 100,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Kreuzkümmel, gemahlen",
+        "g": 2,
+        "k100": 375,
+        "p100": 18,
+        "c100": 34,
+        "f100": 22,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Paprikapulver",
+        "g": 2,
+        "k100": 282,
+        "p100": 14,
+        "c100": 19,
+        "f100": 13,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Salz",
+        "g": 1.0,
+        "k100": 0,
+        "p100": 0,
+        "c100": 0,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Steak quer zur Faser in dünne Streifen schneiden. Mit Sojasauce, halbem Limettensaft, Kreuzkümmel und Paprika mischen. Den trocken gewogenen Reis nach Packung garen.",
+      "Paprika würfeln und im halben Öl braten. Mais und abgetropfte Bohnen zugeben und erhitzen.",
+      "Steak im restlichen Öl portionsweise kräftig braten und bis zum gewünschten Gargrad garen. Honig und restlichen Limettensaft kurz unterziehen.",
+      "Koriander, Frühlingszwiebel und entkernte Jalapeño fein hacken, unter den Reis mischen. Reis, Steak und Bohnen aufteilen. Joghurt als kühlen Dip dazugeben."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt zwei normale Referenzportionen. Rohzutaten vor dem Garen wiegen; Dosenware abgetropft. Die App verkleinert die Portion bei kleinerem Mahlzeitenbudget.",
+    "hpSource": {
+      "profile": "The Meal Prep Manual",
+      "label": "The Meal Prep Manual",
+      "url": "https://mealprepmanual.com/honey-lime-steak-burrito-bowls/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Variante: Mehr mageres Steak, weniger Reis und Öl, zusätzlich ein kleiner Joghurtdip. Alle Nährwerte sind aus den hier hinterlegten Rohzutaten neu berechnet.",
+      "adaptationRu": "Собственная версия ITOGO: состав и размер порции изменены; пищевая ценность заново рассчитана по указанным ингредиентам."
+    },
+    "nutritionRevision": "hp-2026-12-25-v1"
+  },
+  {
+    "n": "Kurkuma-Hähnchen mit Reis und weißer Joghurtsauce",
+    "cat": "h",
+    "min": 30,
+    "serv": 2,
+    "base": true,
+    "tags": [
+      "high protein",
+      "hp-neu-dezember",
+      "meal prep",
+      "hp-huhn",
+      "bowls"
+    ],
+    "proteinMeal": "l",
+    "ing": [
+      {
+        "n": "Hähnchenbrust, roh",
+        "g": 440,
+        "k100": 110,
+        "p100": 23,
+        "c100": 0,
+        "f100": 2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Reis, roh",
+        "g": 80,
+        "k100": 356,
+        "p100": 7,
+        "c100": 79,
+        "f100": 0.7,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Griechischer Joghurt 0 %",
+        "g": 220,
+        "k100": 59,
+        "p100": 10,
+        "c100": 3.6,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Gurke",
+        "g": 120,
+        "k100": 15,
+        "p100": 0.7,
+        "c100": 2.2,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Tomate",
+        "g": 120,
+        "k100": 18,
+        "p100": 0.9,
+        "c100": 2.7,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Blattsalat",
+        "g": 60,
+        "k100": 14,
+        "p100": 1.4,
+        "c100": 1.3,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Zwiebel",
+        "g": 40,
+        "k100": 40,
+        "p100": 1.1,
+        "c100": 7.6,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Knoblauch",
+        "g": 8,
+        "k100": 149,
+        "p100": 6.4,
+        "c100": 28,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Zitronensaft",
+        "g": 30,
+        "k100": 22,
+        "p100": 0.4,
+        "c100": 2.5,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Mayonnaise light",
+        "g": 16,
+        "k100": 270,
+        "p100": 1,
+        "c100": 10,
+        "f100": 25,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Olivenöl",
+        "g": 8,
+        "k100": 884,
+        "p100": 0,
+        "c100": 0,
+        "f100": 100,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Kurkuma, gemahlen",
+        "g": 1.0,
+        "k100": 312,
+        "p100": 10,
+        "c100": 44,
+        "f100": 3,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Kreuzkümmel, gemahlen",
+        "g": 2,
+        "k100": 375,
+        "p100": 18,
+        "c100": 34,
+        "f100": 22,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Paprikapulver",
+        "g": 2,
+        "k100": 282,
+        "p100": 14,
+        "c100": 19,
+        "f100": 13,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Salz",
+        "g": 1.6,
+        "k100": 0,
+        "p100": 0,
+        "c100": 0,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Schwarzer Pfeffer, gemahlen",
+        "g": 0.4,
+        "k100": 251,
+        "p100": 10,
+        "c100": 38,
+        "f100": 3,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Den trocken gewogenen Reis mit Kurkuma und etwas Salz nach Packungsangabe garen.",
+      "Hähnchen in Streifen schneiden. Mit Kreuzkümmel, Paprika, Pfeffer, halbem Zitronensaft und Öl mischen. In einer heißen Pfanne portionsweise vollständig durchbraten.",
+      "Gurke, Tomate und Zwiebel klein schneiden, Salat waschen und trocken schleudern.",
+      "Joghurt mit Light-Mayonnaise, geriebenem Knoblauch und restlichem Zitronensaft verrühren. Mit Reis, Hähnchen und Salat anrichten; Sauce separat portionieren."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt zwei normale Referenzportionen. Rohzutaten vor dem Garen wiegen; Dosenware abgetropft. Die App verkleinert die Portion bei kleinerem Mahlzeitenbudget.",
+    "hpSource": {
+      "profile": "The Meal Prep Manual",
+      "label": "The Meal Prep Manual",
+      "url": "https://mealprepmanual.com/halal-cart-style-chicken-buffet-prep/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Variante: Hähnchenbrust statt Keule und Joghurt mit wenig Light-Mayonnaise statt mayonnaisebetonter Sauce. Alle Nährwerte sind aus den hier hinterlegten Rohzutaten neu berechnet.",
+      "adaptationRu": "Собственная версия ITOGO: состав и размер порции изменены; пищевая ценность заново рассчитана по указанным ингредиентам."
+    },
+    "nutritionRevision": "hp-2026-12-25-v1"
+  },
+  {
+    "n": "Chili-Limetten-Hähnchen mit Goldreis und Brokkoli",
+    "cat": "h",
+    "min": 35,
+    "serv": 2,
+    "base": true,
+    "tags": [
+      "high protein",
+      "hp-neu-dezember",
+      "meal prep",
+      "hp-huhn",
+      "bowls"
+    ],
+    "proteinMeal": "l",
+    "ing": [
+      {
+        "n": "Hähnchenbrust, roh",
+        "g": 480,
+        "k100": 110,
+        "p100": 23,
+        "c100": 0,
+        "f100": 2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Reis, roh",
+        "g": 60,
+        "k100": 356,
+        "p100": 7,
+        "c100": 79,
+        "f100": 0.7,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Nudeln, roh",
+        "g": 30,
+        "k100": 350,
+        "p100": 13,
+        "c100": 70,
+        "f100": 1.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Brokkoli",
+        "g": 260,
+        "k100": 34,
+        "p100": 2.8,
+        "c100": 2.7,
+        "f100": 0.4,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Griechischer Joghurt 0 %",
+        "g": 80,
+        "k100": 59,
+        "p100": 10,
+        "c100": 3.6,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Limettensaft",
+        "g": 24,
+        "k100": 25,
+        "p100": 0.4,
+        "c100": 3,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Knoblauch",
+        "g": 6,
+        "k100": 149,
+        "p100": 6.4,
+        "c100": 28,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Butter",
+        "g": 8,
+        "k100": 744,
+        "p100": 0.7,
+        "c100": 0.6,
+        "f100": 82,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Olivenöl",
+        "g": 6,
+        "k100": 884,
+        "p100": 0,
+        "c100": 0,
+        "f100": 100,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Kurkuma, gemahlen",
+        "g": 1.0,
+        "k100": 312,
+        "p100": 10,
+        "c100": 44,
+        "f100": 3,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Paprikapulver",
+        "g": 2,
+        "k100": 282,
+        "p100": 14,
+        "c100": 19,
+        "f100": 13,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Chiliflocken",
+        "g": 0.8,
+        "k100": 282,
+        "p100": 12,
+        "c100": 29,
+        "f100": 14,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Oregano, getrocknet",
+        "g": 0.6,
+        "k100": 265,
+        "p100": 9,
+        "c100": 27,
+        "f100": 4,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Salz",
+        "g": 1.6,
+        "k100": 0,
+        "p100": 0,
+        "c100": 0,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Die trocken gewogene Pasta in kleine Stücke brechen und in der Butter leicht anrösten. Trockenen Reis und Kurkuma zufügen, mit Wasser nach Packungsbedarf garen.",
+      "Hähnchen mit Öl, Paprika, Chili, Oregano, fein geriebenem Knoblauch und halbem Limettensaft mischen.",
+      "Hähnchen in einer heißen Pfanne vollständig durchbraten. Brokkoli parallel in wenig Wasser 5–7 Minuten bissfest dünsten.",
+      "Joghurt mit restlichem Limettensaft verrühren. Goldreis, Hähnchen und Brokkoli nach geplanter Portionszahl anrichten, den Dip dazugeben."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt zwei normale Referenzportionen. Rohzutaten vor dem Garen wiegen; Dosenware abgetropft. Die App verkleinert die Portion bei kleinerem Mahlzeitenbudget.",
+    "hpSource": {
+      "profile": "The Meal Prep Manual",
+      "label": "The Meal Prep Manual",
+      "url": "https://mealprepmanual.com/chile-lime-chicken-with-golden-rice/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Variante: Brust statt Keule, gewöhnliches Wasser statt als Eiweißquelle angerechneter Knochenbrühe; kleiner Joghurtdip. Alle Nährwerte sind aus den hier hinterlegten Rohzutaten neu berechnet.",
+      "adaptationRu": "Собственная версия ITOGO: состав и размер порции изменены; пищевая ценность заново рассчитана по указанным ингредиентам."
+    },
+    "nutritionRevision": "hp-2026-12-25-v1"
+  },
+  {
+    "n": "Curry-Bratreis mit Hähnchen und ganzen Eiern",
+    "cat": "h",
+    "min": 30,
+    "serv": 2,
+    "base": true,
+    "tags": [
+      "high protein",
+      "hp-neu-dezember",
+      "meal prep",
+      "hp-huhn",
+      "bowls"
+    ],
+    "proteinMeal": "l",
+    "ing": [
+      {
+        "n": "Hähnchenbrust, roh",
+        "g": 420,
+        "k100": 110,
+        "p100": 23,
+        "c100": 0,
+        "f100": 2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Ganze Eier",
+        "g": 100,
+        "k100": 143,
+        "p100": 12.6,
+        "c100": 0.7,
+        "f100": 9.5,
+        "u": "g",
+        "c": "Gericht",
+        "por": 50,
+        "pl": "1 Ei"
+      },
+      {
+        "n": "Reis, roh",
+        "g": 80,
+        "k100": 356,
+        "p100": 7,
+        "c100": 79,
+        "f100": 0.7,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Griechischer Joghurt 0 %",
+        "g": 70,
+        "k100": 59,
+        "p100": 10,
+        "c100": 3.6,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Zucchini",
+        "g": 140,
+        "k100": 19,
+        "p100": 1.6,
+        "c100": 2,
+        "f100": 0.4,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Paprika",
+        "g": 120,
+        "k100": 27,
+        "p100": 1,
+        "c100": 4.5,
+        "f100": 0.3,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Zwiebel",
+        "g": 60,
+        "k100": 40,
+        "p100": 1.1,
+        "c100": 7.6,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Knoblauch",
+        "g": 8,
+        "k100": 149,
+        "p100": 6.4,
+        "c100": 28,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Tomatenmark",
+        "g": 16,
+        "k100": 82,
+        "p100": 4.3,
+        "c100": 14,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Koriandergrün",
+        "g": 8,
+        "k100": 23,
+        "p100": 2.1,
+        "c100": 0.9,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Zitronensaft",
+        "g": 20,
+        "k100": 22,
+        "p100": 0.4,
+        "c100": 2.5,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Olivenöl",
+        "g": 10,
+        "k100": 884,
+        "p100": 0,
+        "c100": 0,
+        "f100": 100,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Currypulver",
+        "g": 4,
+        "k100": 325,
+        "p100": 14,
+        "c100": 25,
+        "f100": 14,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Paprikapulver",
+        "g": 1.0,
+        "k100": 282,
+        "p100": 14,
+        "c100": 19,
+        "f100": 13,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Salz",
+        "g": 1.4,
+        "k100": 0,
+        "p100": 0,
+        "c100": 0,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Reis trocken abwiegen und nach Packungsangabe garen. Auf einem großen Teller kurz ausdampfen lassen. Gemüse klein schneiden.",
+      "Hähnchen würfeln, mit Joghurt, Curry, Paprika und Zitronensaft mischen. Im halben Öl vollständig durchbraten, dann herausnehmen.",
+      "Zwiebel, Paprika und Zucchini im übrigen Öl braten. Knoblauch und Tomatenmark kurz mitrösten. Ganze Eier direkt aufschlagen, zugeben und unter Rühren vollständig stocken lassen.",
+      "Reis und Hähnchen unterheben, kräftig durchbraten und mit Salz abschmecken. Mit gehacktem Koriander anrichten. Ein Referenzteller enthält etwa ein ganzes Ei."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt zwei normale Referenzportionen. Rohzutaten vor dem Garen wiegen; Dosenware abgetropft. Die App verkleinert die Portion bei kleinerem Mahlzeitenbudget.",
+    "hpSource": {
+      "profile": "The Meal Prep Manual",
+      "label": "The Meal Prep Manual",
+      "url": "https://mealprepmanual.com/curried-chicken-fried-rice/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Variante: Hähnchenbrust, trocken abgewogener Reis und zusätzlich ganze Eier; keine getrennten Ei-Bestandteile. Alle Nährwerte sind aus den hier hinterlegten Rohzutaten neu berechnet.",
+      "adaptationRu": "Собственная версия ITOGO: состав и размер порции изменены; пищевая ценность заново рассчитана по указанным ингредиентам."
+    },
+    "nutritionRevision": "hp-2026-12-25-v1"
+  },
+  {
+    "n": "Geschmortes Enchilada-Hähnchen mit Reis",
+    "cat": "h",
+    "min": 40,
+    "serv": 2,
+    "base": true,
+    "tags": [
+      "high protein",
+      "hp-neu-dezember",
+      "meal prep",
+      "hp-huhn",
+      "bowls"
+    ],
+    "proteinMeal": "l",
+    "ing": [
+      {
+        "n": "Hähnchenbrust, roh",
+        "g": 480,
+        "k100": 110,
+        "p100": 23,
+        "c100": 0,
+        "f100": 2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Reis, roh",
+        "g": 80,
+        "k100": 356,
+        "p100": 7,
+        "c100": 79,
+        "f100": 0.7,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Passierte Tomaten",
+        "g": 280,
+        "k100": 32,
+        "p100": 1.4,
+        "c100": 5,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Blumenkohl, roh",
+        "g": 120,
+        "k100": 25,
+        "p100": 1.9,
+        "c100": 3,
+        "f100": 0.3,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Zwiebel",
+        "g": 60,
+        "k100": 40,
+        "p100": 1.1,
+        "c100": 7.6,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Knoblauch",
+        "g": 8,
+        "k100": 149,
+        "p100": 6.4,
+        "c100": 28,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Tomatenmark",
+        "g": 20,
+        "k100": 82,
+        "p100": 4.3,
+        "c100": 14,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Chipotle-Paste",
+        "g": 14,
+        "k100": 90,
+        "p100": 2,
+        "c100": 12,
+        "f100": 3,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Limettensaft",
+        "g": 20,
+        "k100": 25,
+        "p100": 0.4,
+        "c100": 3,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Reibekäse light",
+        "g": 50,
+        "k100": 264,
+        "p100": 28,
+        "c100": 2,
+        "f100": 16,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Koriandergrün",
+        "g": 8,
+        "k100": 23,
+        "p100": 2.1,
+        "c100": 0.9,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Olivenöl",
+        "g": 6,
+        "k100": 884,
+        "p100": 0,
+        "c100": 0,
+        "f100": 100,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Salz",
+        "g": 1.4,
+        "k100": 0,
+        "p100": 0,
+        "c100": 0,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Zwiebel und Knoblauch hacken, Blumenkohl sehr klein schneiden. In einem breiten Topf im Öl anschwitzen und Tomatenmark kurz mitrösten.",
+      "Passierte Tomaten, Chipotle und etwas Wasser zugeben. Hähnchen in größere Würfel schneiden, in die Sauce legen und zugedeckt 20–25 Minuten sanft schmoren, bis es vollständig durchgegart ist.",
+      "Den trocken abgewogenen Reis nach Packungsangabe garen. Hähnchen mit zwei Gabeln etwas auseinanderziehen; Sauce bei Bedarf offen einkochen.",
+      "Limettensaft und Salz in die Sauce geben. Mit Reis aufteilen und mit Light-Käse und Koriander bestreuen."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt zwei normale Referenzportionen. Rohzutaten vor dem Garen wiegen; Dosenware abgetropft. Die App verkleinert die Portion bei kleinerem Mahlzeitenbudget.",
+    "hpSource": {
+      "profile": "The Meal Prep Manual",
+      "label": "The Meal Prep Manual",
+      "url": "https://mealprepmanual.com/slow-cooker-enchilada-chicken/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Variante: Topfversion statt sechsstündigem Slow-Cooker-Verfahren, trockener Reis und Light-Käse. Alle Nährwerte sind aus den hier hinterlegten Rohzutaten neu berechnet.",
+      "adaptationRu": "Собственная версия ITOGO: состав и размер порции изменены; пищевая ценность заново рассчитана по указанным ингредиентам."
+    },
+    "nutritionRevision": "hp-2026-12-25-v1"
+  },
+  {
+    "n": "Gochujang-Hähnchenhack-Nudeln mit Kohl",
+    "cat": "h",
+    "min": 25,
+    "serv": 2,
+    "base": true,
+    "tags": [
+      "high protein",
+      "hp-neu-dezember",
+      "meal prep",
+      "hp-huhn",
+      "pasta"
+    ],
+    "proteinMeal": "l",
+    "ing": [
+      {
+        "n": "Hähnchenhack aus Brust, roh",
+        "g": 460,
+        "k100": 110,
+        "p100": 23,
+        "c100": 0,
+        "f100": 2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Nudeln, roh",
+        "g": 90,
+        "k100": 350,
+        "p100": 13,
+        "c100": 70,
+        "f100": 1.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Weißkohl, roh",
+        "g": 200,
+        "k100": 25,
+        "p100": 1.3,
+        "c100": 3.3,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Karotte",
+        "g": 100,
+        "k100": 41,
+        "p100": 0.9,
+        "c100": 6.8,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Frühlingszwiebel",
+        "g": 30,
+        "k100": 32,
+        "p100": 1.8,
+        "c100": 4.7,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Knoblauch",
+        "g": 8,
+        "k100": 149,
+        "p100": 6.4,
+        "c100": 28,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Gochujang-Paste",
+        "g": 30,
+        "k100": 200,
+        "p100": 4,
+        "c100": 38,
+        "f100": 2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Hoisin-Sauce",
+        "g": 20,
+        "k100": 220,
+        "p100": 3,
+        "c100": 44,
+        "f100": 3,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Sojasauce",
+        "g": 24,
+        "k100": 53,
+        "p100": 8.1,
+        "c100": 4.9,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Essig",
+        "g": 16,
+        "k100": 20,
+        "p100": 0,
+        "c100": 0.5,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Sesamöl",
+        "g": 8,
+        "k100": 884,
+        "p100": 0,
+        "c100": 0,
+        "f100": 100,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Sesam",
+        "g": 6,
+        "k100": 573,
+        "p100": 17.7,
+        "c100": 11.7,
+        "f100": 49.7,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Nudeln trocken abwiegen und nach Packungsangabe garen. Kohl fein hobeln, Karotte in dünne Streifen schneiden.",
+      "Gemüse im halben Sesamöl kurz bissfest braten und herausnehmen. Hähnchenhack im restlichen Öl krümelig und vollständig durchbraten.",
+      "Knoblauch kurz mitbraten. Gochujang, Hoisin, Sojasauce und Essig mit etwas Nudelwasser verrühren und zum Hack geben.",
+      "Nudeln und Gemüse unterheben und alles heiß durchschwenken. Mit Frühlingszwiebel und Sesam bestreuen und nach geplanter Portionszahl aufteilen."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt zwei normale Referenzportionen. Rohzutaten vor dem Garen wiegen; Dosenware abgetropft. Die App verkleinert die Portion bei kleinerem Mahlzeitenbudget.",
+    "hpSource": {
+      "profile": "Mason Fit",
+      "label": "Mason Fit",
+      "url": "https://masonfit.com/gochujang-chicken-noodles/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Variante: Mehr Brusthack pro Portion, weniger Pasta und Sauce; alle Zutaten neu bilanziert. Alle Nährwerte sind aus den hier hinterlegten Rohzutaten neu berechnet.",
+      "adaptationRu": "Собственная версия ITOGO: состав и размер порции изменены; пищевая ценность заново рассчитана по указанным ингредиентам."
+    },
+    "nutritionRevision": "hp-2026-12-25-v1"
+  },
+  {
+    "n": "Puten-Frühstückspfanne mit Süßkartoffel und Ei",
+    "cat": "f",
+    "min": 35,
+    "serv": 2,
+    "base": true,
+    "tags": [
+      "high protein",
+      "hp-neu-dezember",
+      "meal prep",
+      "hp-pute"
+    ],
+    "proteinMeal": "b",
+    "ing": [
+      {
+        "n": "Putenhack aus Brust, roh",
+        "g": 320,
+        "k100": 107,
+        "p100": 24,
+        "c100": 0,
+        "f100": 1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Ganze Eier",
+        "g": 200,
+        "k100": 143,
+        "p100": 12.6,
+        "c100": 0.7,
+        "f100": 9.5,
+        "u": "g",
+        "c": "Gericht",
+        "por": 50,
+        "pl": "1 Ei"
+      },
+      {
+        "n": "Körniger Frischkäse light",
+        "g": 200,
+        "k100": 72,
+        "p100": 12.7,
+        "c100": 4,
+        "f100": 0.4,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Süßkartoffel, roh",
+        "g": 200,
+        "k100": 86,
+        "p100": 1.6,
+        "c100": 17,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Avocado, Fruchtfleisch",
+        "g": 50,
+        "k100": 160,
+        "p100": 2,
+        "c100": 1.8,
+        "f100": 14.7,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Ahornsirup",
+        "g": 10,
+        "k100": 260,
+        "p100": 0,
+        "c100": 65,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Olivenöl",
+        "g": 8,
+        "k100": 884,
+        "p100": 0,
+        "c100": 0,
+        "f100": 100,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Salbei, getrocknet",
+        "g": 1.0,
+        "k100": 315,
+        "p100": 11,
+        "c100": 20,
+        "f100": 13,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Paprikapulver",
+        "g": 2,
+        "k100": 282,
+        "p100": 14,
+        "c100": 19,
+        "f100": 13,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Schwarzer Pfeffer, gemahlen",
+        "g": 0.4,
+        "k100": 251,
+        "p100": 10,
+        "c100": 38,
+        "f100": 3,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Salz",
+        "g": 1.4,
+        "k100": 0,
+        "p100": 0,
+        "c100": 0,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Süßkartoffel klein würfeln und mit der Hälfte des Öls 20–25 Minuten bei 210 °C Ober-/Unterhitze backen. Zwischendurch wenden.",
+      "Putenhack mit Salbei, Paprika, Salz und Pfeffer im übrigen Öl krümelig und vollständig durchbraten. Ahornsirup am Schluss kurz unterrühren.",
+      "Ganze Eier verquirlen und in einer beschichteten Pfanne unter Rühren vollständig stocken lassen. Pro Referenzportion sind zwei ganze Eier vorgesehen.",
+      "Süßkartoffeln, Putenhack und Rührei nach geplanter Portionszahl verteilen. Körnigen Frischkäse und gewürfelte Avocado kalt dazugeben."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt zwei normale Referenzportionen. Rohzutaten vor dem Garen wiegen; Dosenware abgetropft. Die App verkleinert die Portion bei kleinerem Mahlzeitenbudget.",
+    "hpSource": {
+      "profile": "Mason Fit",
+      "label": "Mason Fit",
+      "url": "https://masonfit.com/healthy-breakfast-sausage-bowls/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Variante: Mageres Putenbrusthack, zwei ganze Eier und Light-Hüttenkäse je Referenzportion; deutlich weniger Sirup und Öl. Alle Nährwerte sind aus den hier hinterlegten Rohzutaten neu berechnet.",
+      "adaptationRu": "Собственная версия ITOGO: состав и размер порции изменены; пищевая ценность заново рассчитана по указанным ингредиентам."
+    },
+    "nutritionRevision": "hp-2026-12-25-v1"
+  },
+  {
+    "n": "Zitronen-Garnelen mit Brokkoli-Orzo",
+    "cat": "h",
+    "min": 25,
+    "serv": 2,
+    "base": true,
+    "tags": [
+      "high protein",
+      "hp-neu-dezember",
+      "meal prep",
+      "hp-fisch",
+      "pasta"
+    ],
+    "proteinMeal": "l",
+    "ing": [
+      {
+        "n": "Garnelen, roh, geschält",
+        "g": 500,
+        "k100": 85,
+        "p100": 19,
+        "c100": 0,
+        "f100": 1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Orzo, trocken",
+        "g": 80,
+        "k100": 350,
+        "p100": 13,
+        "c100": 70,
+        "f100": 1.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Brokkoli",
+        "g": 260,
+        "k100": 34,
+        "p100": 2.8,
+        "c100": 2.7,
+        "f100": 0.4,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Skyr natur",
+        "g": 200,
+        "k100": 65,
+        "p100": 10.6,
+        "c100": 4.4,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Knoblauch",
+        "g": 10,
+        "k100": 149,
+        "p100": 6.4,
+        "c100": 28,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Zitronensaft",
+        "g": 30,
+        "k100": 22,
+        "p100": 0.4,
+        "c100": 2.5,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Petersilie",
+        "g": 8,
+        "k100": 36,
+        "p100": 3,
+        "c100": 3,
+        "f100": 0.8,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Butter",
+        "g": 8,
+        "k100": 744,
+        "p100": 0.7,
+        "c100": 0.6,
+        "f100": 82,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Olivenöl",
+        "g": 6,
+        "k100": 884,
+        "p100": 0,
+        "c100": 0,
+        "f100": 100,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Chiliflocken",
+        "g": 0.4,
+        "k100": 282,
+        "p100": 12,
+        "c100": 29,
+        "f100": 14,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Salz",
+        "g": 1.0,
+        "k100": 0,
+        "p100": 0,
+        "c100": 0,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Schwarzer Pfeffer, gemahlen",
+        "g": 0.4,
+        "k100": 251,
+        "p100": 10,
+        "c100": 38,
+        "f100": 3,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Orzo trocken abwiegen und nach Packungsangabe in Wasser garen. Brokkoli in kleine Röschen teilen und die letzten fünf Minuten mitgaren. Etwas Kochwasser auffangen.",
+      "Garnelen nach dem Auftauen abtropfen lassen und roh ohne Schale abwiegen. Trocken tupfen und in Öl und Butter mit gehacktem Knoblauch braten, bis sie durchgehend undurchsichtig und gar sind.",
+      "Orzo und Brokkoli mit den Garnelen mischen. Chili, Zitronensaft und etwas Kochwasser zugeben, kurz durchschwenken.",
+      "Pfanne vom Herd nehmen. Skyr mit wenig warmem Kochwasser glattrühren und behutsam unterheben; nicht mehr kochen. Mit Petersilie, Salz und Pfeffer abschmecken."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt zwei normale Referenzportionen. Rohzutaten vor dem Garen wiegen; Dosenware abgetropft. Die App verkleinert die Portion bei kleinerem Mahlzeitenbudget.",
+    "hpSource": {
+      "profile": "Skinnytaste",
+      "label": "Skinnytaste",
+      "url": "https://www.skinnytaste.com/shrimp-scampi-with-broccoli-orzo/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Variante: Größere Garnelenportion und zusätzlicher Skyr, weniger Fett; Orzo wird trocken gewogen. Alle Nährwerte sind aus den hier hinterlegten Rohzutaten neu berechnet.",
+      "adaptationRu": "Собственная версия ITOGO: состав и размер порции изменены; пищевая ценность заново рассчитана по указанным ингредиентам."
+    },
+    "nutritionRevision": "hp-2026-12-25-v1"
+  },
+  {
+    "n": "Ratatouille-Auflauf mit Hüttenkäse und Mozzarella",
+    "cat": "h",
+    "min": 65,
+    "serv": 2,
+    "base": true,
+    "tags": [
+      "high protein",
+      "hp-neu-dezember",
+      "meal prep",
+      "hp-vegetarisch",
+      "vegetarisch"
+    ],
+    "proteinMeal": "l",
+    "ing": [
+      {
+        "n": "Körniger Frischkäse light",
+        "g": 500,
+        "k100": 72,
+        "p100": 12.7,
+        "c100": 4,
+        "f100": 0.4,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Mozzarella light, mikrobielles Lab",
+        "g": 180,
+        "k100": 170,
+        "p100": 24,
+        "c100": 1,
+        "f100": 8,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Ganze Eier",
+        "g": 100,
+        "k100": 143,
+        "p100": 12.6,
+        "c100": 0.7,
+        "f100": 9.5,
+        "u": "g",
+        "c": "Gericht",
+        "por": 50,
+        "pl": "1 Ei"
+      },
+      {
+        "n": "Zucchini",
+        "g": 140,
+        "k100": 19,
+        "p100": 1.6,
+        "c100": 2,
+        "f100": 0.4,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Aubergine, roh",
+        "g": 140,
+        "k100": 25,
+        "p100": 1,
+        "c100": 3,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Paprika",
+        "g": 80,
+        "k100": 27,
+        "p100": 1,
+        "c100": 4.5,
+        "f100": 0.3,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Passierte Tomaten",
+        "g": 140,
+        "k100": 32,
+        "p100": 1.4,
+        "c100": 5,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Zwiebel",
+        "g": 40,
+        "k100": 40,
+        "p100": 1.1,
+        "c100": 7.6,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Knoblauch",
+        "g": 6,
+        "k100": 149,
+        "p100": 6.4,
+        "c100": 28,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Basilikum",
+        "g": 6,
+        "k100": 23,
+        "p100": 3.2,
+        "c100": 1.1,
+        "f100": 0.6,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Oregano, getrocknet",
+        "g": 1.0,
+        "k100": 265,
+        "p100": 9,
+        "c100": 27,
+        "f100": 4,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Olivenöl",
+        "g": 6,
+        "k100": 884,
+        "p100": 0,
+        "c100": 0,
+        "f100": 100,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Salz",
+        "g": 1.4,
+        "k100": 0,
+        "p100": 0,
+        "c100": 0,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Schwarzer Pfeffer, gemahlen",
+        "g": 0.4,
+        "k100": 251,
+        "p100": 10,
+        "c100": 38,
+        "f100": 3,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Ofen auf 200 °C Ober-/Unterhitze vorheizen. Zucchini und Aubergine dünn schneiden, mit halbem Öl bestreichen und zehn Minuten auf einem Blech vorgaren.",
+      "Zwiebel, Paprika und Knoblauch klein schneiden und im übrigen Öl anschwitzen. Passierte Tomaten, Oregano, Salz und Pfeffer zufügen und fünf Minuten köcheln.",
+      "Körnigen Frischkäse mit den ganzen Eiern und der Hälfte des Mozzarellas verrühren. Gemüse, Tomatensauce und Käsemasse abwechselnd in eine passende Form schichten.",
+      "Restlichen Mozzarella daraufgeben. Etwa 30–35 Minuten backen, bis der Auflauf auch in der Mitte fest und durchgegart ist. Zehn Minuten ruhen lassen, mit Basilikum bestreuen und portionieren."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt zwei normale Referenzportionen. Rohzutaten vor dem Garen wiegen; Dosenware abgetropft. Die App verkleinert die Portion bei kleinerem Mahlzeitenbudget.",
+    "hpSource": {
+      "profile": "Skinnytaste",
+      "label": "Skinnytaste",
+      "url": "https://www.skinnytaste.com/ratatouille-lasagna/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Variante: Kompaktere Gemüsemenge und mehr Light-Hüttenkäse; Mozzarella mit mikrobiellem Lab statt Parmesan. Alle Nährwerte sind aus den hier hinterlegten Rohzutaten neu berechnet.",
+      "adaptationRu": "Собственная версия ITOGO: состав и размер порции изменены; пищевая ценность заново рассчитана по указанным ингредиентам."
+    },
+    "nutritionRevision": "hp-2026-12-25-v1"
+  },
+  {
+    "n": "Southwest-Lachs mit Bohnen-Mais-Salsa und Skyr",
+    "cat": "h",
+    "min": 25,
+    "serv": 2,
+    "base": true,
+    "tags": [
+      "high protein",
+      "hp-neu-dezember",
+      "meal prep",
+      "hp-fisch",
+      "bowls"
+    ],
+    "proteinMeal": "l",
+    "ing": [
+      {
+        "n": "Lachs, roh",
+        "g": 400,
+        "k100": 208,
+        "p100": 20,
+        "c100": 0,
+        "f100": 13,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Schwarze Bohnen, Dose, abgetropft",
+        "g": 160,
+        "k100": 100,
+        "p100": 7,
+        "c100": 13,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Mais, abgetropft",
+        "g": 80,
+        "k100": 79,
+        "p100": 2.9,
+        "c100": 12.4,
+        "f100": 1.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Skyr natur",
+        "g": 280,
+        "k100": 65,
+        "p100": 10.6,
+        "c100": 4.4,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Paprika",
+        "g": 120,
+        "k100": 27,
+        "p100": 1,
+        "c100": 4.5,
+        "f100": 0.3,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Zwiebel",
+        "g": 40,
+        "k100": 40,
+        "p100": 1.1,
+        "c100": 7.6,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Limettensaft",
+        "g": 30,
+        "k100": 25,
+        "p100": 0.4,
+        "c100": 3,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Koriandergrün",
+        "g": 8,
+        "k100": 23,
+        "p100": 2.1,
+        "c100": 0.9,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Olivenöl",
+        "g": 6,
+        "k100": 884,
+        "p100": 0,
+        "c100": 0,
+        "f100": 100,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Paprikapulver",
+        "g": 2,
+        "k100": 282,
+        "p100": 14,
+        "c100": 19,
+        "f100": 13,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Salz",
+        "g": 1.0,
+        "k100": 0,
+        "p100": 0,
+        "c100": 0,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Schwarzer Pfeffer, gemahlen",
+        "g": 0.4,
+        "k100": 251,
+        "p100": 10,
+        "c100": 38,
+        "f100": 3,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Lachs roh und ohne ungenießbare Teile abwiegen. Mit Paprika, Pfeffer und wenig Salz würzen.",
+      "Lachs im Öl zunächst auf der Hautseite, dann auf der anderen Seite braten. Je nach Dicke etwa 4–5 Minuten pro Seite garen, bis er im Inneren gar ist.",
+      "Bohnen und Mais abtropfen lassen. Mit fein gewürfelter Paprika, Zwiebel, Koriander und halbem Limettensaft mischen.",
+      "Skyr mit restlichem Limettensaft und einem kleinen Schluck Wasser glattrühren. Lachs, Salsa und Skyr nach geplanter Portionszahl verteilen."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt zwei normale Referenzportionen. Rohzutaten vor dem Garen wiegen; Dosenware abgetropft. Die App verkleinert die Portion bei kleinerem Mahlzeitenbudget.",
+    "hpSource": {
+      "profile": "Healthy Fitness Meals",
+      "label": "Healthy Fitness Meals",
+      "url": "https://healthyfitnessmeals.com/pan-seared-salmon/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Variante: 200 g roher Lachs je Referenzportion, zusätzlich Skyr und angepasste Bohnenmenge. Alle Nährwerte sind aus den hier hinterlegten Rohzutaten neu berechnet.",
+      "adaptationRu": "Собственная версия ITOGO: состав и размер порции изменены; пищевая ценность заново рассчитана по указанным ингредиентам."
+    },
+    "nutritionRevision": "hp-2026-12-25-v1"
+  },
+  {
+    "n": "Erdnuss-Tofu-Salat mit Edamame und Limette",
+    "cat": "h",
+    "min": 30,
+    "serv": 2,
+    "base": true,
+    "tags": [
+      "high protein",
+      "hp-neu-dezember",
+      "meal prep",
+      "hp-vegetarisch",
+      "vegetarisch",
+      "vegan",
+      "salat"
+    ],
+    "proteinMeal": "l",
+    "ing": [
+      {
+        "n": "Naturtofu, fest",
+        "g": 600,
+        "k100": 144,
+        "p100": 16,
+        "c100": 1.5,
+        "f100": 8,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Edamame, TK, ohne Schale",
+        "g": 200,
+        "k100": 122,
+        "p100": 11,
+        "c100": 3.8,
+        "f100": 5.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Erdnussbutter",
+        "g": 24,
+        "k100": 610,
+        "p100": 25,
+        "c100": 14,
+        "f100": 50,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Gurke",
+        "g": 90,
+        "k100": 15,
+        "p100": 0.7,
+        "c100": 2.2,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Paprika",
+        "g": 80,
+        "k100": 27,
+        "p100": 1,
+        "c100": 4.5,
+        "f100": 0.3,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Karotte",
+        "g": 70,
+        "k100": 41,
+        "p100": 0.9,
+        "c100": 6.8,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Knoblauch",
+        "g": 6,
+        "k100": 149,
+        "p100": 6.4,
+        "c100": 28,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Ingwer",
+        "g": 6,
+        "k100": 80,
+        "p100": 1.8,
+        "c100": 16,
+        "f100": 0.8,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Limettensaft",
+        "g": 30,
+        "k100": 25,
+        "p100": 0.4,
+        "c100": 3,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Sojasauce",
+        "g": 24,
+        "k100": 53,
+        "p100": 8.1,
+        "c100": 4.9,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Koriandergrün",
+        "g": 6,
+        "k100": 23,
+        "p100": 2.1,
+        "c100": 0.9,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Olivenöl",
+        "g": 4,
+        "k100": 884,
+        "p100": 0,
+        "c100": 0,
+        "f100": 100,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Speisestärke",
+        "g": 6,
+        "k100": 350,
+        "p100": 0.3,
+        "c100": 86,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Tofu abtropfen lassen, trocken tupfen und würfeln. Mit Stärke mischen und im Öl in einer beschichteten Pfanne rundherum goldbraun braten.",
+      "Geschälte Edamame nach Packung vollständig garen, abgießen und kurz abkühlen lassen.",
+      "Erdnussbutter, Sojasauce, Limettensaft, geriebenen Ingwer und Knoblauch mit warmem Wasser zu einer dünnflüssigen Sauce verrühren.",
+      "Gurke, Paprika und Karotte fein schneiden. Mit Tofu und Edamame mischen, Sauce und Koriander darübergeben und nach geplanter Portionszahl aufteilen."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt zwei normale Referenzportionen. Rohzutaten vor dem Garen wiegen; Dosenware abgetropft. Die App verkleinert die Portion bei kleinerem Mahlzeitenbudget.",
+    "hpSource": {
+      "profile": "Budget Bytes",
+      "label": "Budget Bytes",
+      "url": "https://www.budgetbytes.com/peanut-tofu-noodle-bowls/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Variante: Salatvariante ohne Nudeln, mit zusätzlichen Edamame, mehr festem Naturtofu und stark reduzierter Ölmenge. Alle Nährwerte sind aus den hier hinterlegten Rohzutaten neu berechnet.",
+      "adaptationRu": "Собственная версия ITOGO: состав и размер порции изменены; пищевая ценность заново рассчитана по указанным ингредиентам."
+    },
+    "nutritionRevision": "hp-2026-12-25-v1"
+  }
+]
