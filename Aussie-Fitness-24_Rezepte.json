@@ -1,0 +1,3734 @@
+[
+  {
+    "n": "Hähnchen-Alfredo-Taschen aus Joghurtteig",
+    "cat": "h",
+    "min": 40,
+    "serv": 2,
+    "base": true,
+    "tags": [
+      "high protein",
+      "aussiefitness",
+      "aussie-neu",
+      "meal prep",
+      "hp-huhn",
+      "pasta"
+    ],
+    "proteinMeal": "l",
+    "ing": [
+      {
+        "n": "Hähnchenbrust, roh",
+        "g": 400,
+        "k100": 110,
+        "p100": 23,
+        "c100": 0,
+        "f100": 2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Weizenmehl Type 405",
+        "g": 90,
+        "k100": 348,
+        "p100": 10,
+        "c100": 72,
+        "f100": 1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Griechischer Joghurt 0 %",
+        "g": 100,
+        "k100": 59,
+        "p100": 10,
+        "c100": 3.6,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Körniger Frischkäse light",
+        "g": 160,
+        "k100": 72,
+        "p100": 12.7,
+        "c100": 4,
+        "f100": 0.4,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Mozzarella light",
+        "g": 60,
+        "k100": 170,
+        "p100": 24,
+        "c100": 1,
+        "f100": 8,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Parmesan",
+        "g": 16,
+        "k100": 402,
+        "p100": 32,
+        "c100": 0,
+        "f100": 30,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Milch 1,5 %",
+        "g": 50,
+        "k100": 47,
+        "p100": 3.4,
+        "c100": 4.9,
+        "f100": 1.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Zwiebel",
+        "g": 50,
+        "k100": 40,
+        "p100": 1.1,
+        "c100": 7.6,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Knoblauch",
+        "g": 8,
+        "k100": 149,
+        "p100": 6.4,
+        "c100": 28,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Hefeflocken",
+        "g": 6,
+        "k100": 340,
+        "p100": 47,
+        "c100": 19,
+        "f100": 5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Backpulver",
+        "g": 4,
+        "k100": 100,
+        "p100": 0,
+        "c100": 25,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Olivenöl",
+        "g": 6,
+        "k100": 884,
+        "p100": 0,
+        "c100": 0,
+        "f100": 100,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Oregano, getrocknet",
+        "g": 1.0,
+        "k100": 265,
+        "p100": 9,
+        "c100": 27,
+        "f100": 4,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Paprikapulver",
+        "g": 2,
+        "k100": 282,
+        "p100": 14,
+        "c100": 19,
+        "f100": 13,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Salz",
+        "g": 1.2,
+        "k100": 0,
+        "p100": 0,
+        "c100": 0,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Hähnchen dünn schneiden, mit Paprika, Salz und halbem Öl mischen. Vollständig durchbraten, herausnehmen und fein zerteilen. Zwiebel und Knoblauch im restlichen Öl anschwitzen.",
+      "Körnigen Frischkäse mit Milch und Parmesan glatt pürieren. Mit Hähnchen und Zwiebeln mischen und kurz erwärmen. Abkühlen lassen; die Füllung soll dick, nicht flüssig sein.",
+      "Mehl, Backpulver, Hefeflocken und Oregano mit dem Joghurt verkneten. Pro Referenzportion zwei kleine Teigstücke ausrollen, Füllung und Mozzarella daraufgeben und die Ränder fest verschließen.",
+      "Die Taschen in einer beschichteten Pfanne zugedeckt bei mittlerer bis niedriger Hitze etwa 5–7 Minuten je Seite backen, bis auch der Teig innen gar ist. Zwei kleine Taschen ergeben eine Referenzportion."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt zwei Referenzportionen. Rohzutaten vor dem Garen wiegen, Konserven abgetropft. Die App verkleinert die Portion bei kleinerem Mahlzeitenbudget.",
+    "hpSource": {
+      "profile": "_aussiefitness",
+      "url": "https://www.instagram.com/_aussiefitness/reel/Dg8L3oDoYyA/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Fassung: Normales Mehl statt australischem Proteinmehl, mehr Hähnchen und Hüttenkäse; zwei handliche Taschen je Referenzportion. Die Nährwerte sind aus den hier gespeicherten Zutaten neu berechnet und entsprechen nicht den Original-Makros.",
+      "adaptationRu": "Собственная версия ITOGO: состав, продукты и порция адаптированы; пищевая ценность заново рассчитана по сохранённым ингредиентам и отличается от оригинала.",
+      "originalProtein": 56
+    },
+    "nutritionRevision": "aussie-2026-12-25-v1"
+  },
+  {
+    "n": "Honig-Sesam-Hähnchen mit Eier-Bratreis",
+    "cat": "h",
+    "min": 35,
+    "serv": 2,
+    "base": true,
+    "tags": [
+      "high protein",
+      "aussiefitness",
+      "aussie-neu",
+      "meal prep",
+      "hp-huhn",
+      "bowls"
+    ],
+    "proteinMeal": "l",
+    "ing": [
+      {
+        "n": "Hähnchenbrust, roh",
+        "g": 440,
+        "k100": 110,
+        "p100": 23,
+        "c100": 0,
+        "f100": 2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Ganze Eier",
+        "g": 100,
+        "k100": 143,
+        "p100": 12.6,
+        "c100": 0.7,
+        "f100": 9.5,
+        "u": "g",
+        "c": "Gericht",
+        "por": 50,
+        "pl": "1 Ei"
+      },
+      {
+        "n": "Reis, roh",
+        "g": 70,
+        "k100": 356,
+        "p100": 7,
+        "c100": 79,
+        "f100": 0.7,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Erbsen (TK)",
+        "g": 80,
+        "k100": 75,
+        "p100": 5.5,
+        "c100": 11,
+        "f100": 0.6,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Karotte",
+        "g": 80,
+        "k100": 41,
+        "p100": 0.9,
+        "c100": 6.8,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Paprika",
+        "g": 80,
+        "k100": 27,
+        "p100": 1,
+        "c100": 4.5,
+        "f100": 0.3,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Sojasauce",
+        "g": 36,
+        "k100": 53,
+        "p100": 8.1,
+        "c100": 4.9,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Knoblauch",
+        "g": 10,
+        "k100": 149,
+        "p100": 6.4,
+        "c100": 28,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Ingwer",
+        "g": 6,
+        "k100": 80,
+        "p100": 1.8,
+        "c100": 16,
+        "f100": 0.8,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Frühlingszwiebel",
+        "g": 24,
+        "k100": 32,
+        "p100": 1.8,
+        "c100": 4.7,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Speisestärke",
+        "g": 20,
+        "k100": 350,
+        "p100": 0.3,
+        "c100": 86,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Ketchup, zuckerreduziert",
+        "g": 24,
+        "k100": 50,
+        "p100": 1,
+        "c100": 10,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Honig",
+        "g": 16,
+        "k100": 304,
+        "p100": 0.3,
+        "c100": 82,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Essig",
+        "g": 10,
+        "k100": 20,
+        "p100": 0,
+        "c100": 0.5,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Sesamöl",
+        "g": 8,
+        "k100": 884,
+        "p100": 0,
+        "c100": 0,
+        "f100": 100,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Sesam",
+        "g": 6,
+        "k100": 573,
+        "p100": 17.7,
+        "c100": 11.7,
+        "f100": 49.7,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Schwarzer Pfeffer, gemahlen",
+        "g": 0.4,
+        "k100": 251,
+        "p100": 10,
+        "c100": 38,
+        "f100": 3,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Reis trocken abwiegen und nach Packung kochen. Hähnchen würfeln, mit etwas Sojasauce, halbem Knoblauch und Pfeffer mischen. Mit der Stärke bestäuben.",
+      "Hähnchen auf Backpapier verteilen und bei 200 °C Ober-/Unterhitze etwa 18–22 Minuten backen, einmal wenden und vollständig durchgaren.",
+      "Gemüse in halbem Sesamöl braten. Ganze Eier direkt zugeben und unter Rühren vollständig stocken lassen. Reis und Frühlingszwiebel untermischen.",
+      "Restliches Sesamöl, Knoblauch, Ingwer, Sojasauce, Ketchup, Essig und etwas Wasser aufkochen. Honig einrühren und Hähnchen darin wenden. Mit Bratreis und Sesam anrichten."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt zwei Referenzportionen. Rohzutaten vor dem Garen wiegen, Konserven abgetropft. Die App verkleinert die Portion bei kleinerem Mahlzeitenbudget.",
+    "hpSource": {
+      "profile": "_aussiefitness",
+      "url": "https://www.instagram.com/_aussiefitness/reel/Ddtk9nyzBHE/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Fassung: Ausschließlich ganze Eier statt Eiklar, Reis trocken gewogen, kleinere Reis- und Honigmenge. Die Nährwerte sind aus den hier gespeicherten Zutaten neu berechnet und entsprechen nicht den Original-Makros.",
+      "adaptationRu": "Собственная версия ITOGO: состав, продукты и порция адаптированы; пищевая ценность заново рассчитана по сохранённым ингредиентам и отличается от оригинала.",
+      "originalProtein": 51
+    },
+    "nutritionRevision": "aussie-2026-12-25-v1"
+  },
+  {
+    "n": "Buffalo-Hähnchen-Makkaroni mit Käse",
+    "cat": "h",
+    "min": 25,
+    "serv": 2,
+    "base": true,
+    "tags": [
+      "high protein",
+      "aussiefitness",
+      "aussie-neu",
+      "meal prep",
+      "hp-huhn",
+      "pasta"
+    ],
+    "proteinMeal": "l",
+    "ing": [
+      {
+        "n": "Hähnchenbrust, roh",
+        "g": 440,
+        "k100": 110,
+        "p100": 23,
+        "c100": 0,
+        "f100": 2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Nudeln, roh",
+        "g": 90,
+        "k100": 350,
+        "p100": 13,
+        "c100": 70,
+        "f100": 1.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Milch 1,5 %",
+        "g": 160,
+        "k100": 47,
+        "p100": 3.4,
+        "c100": 4.9,
+        "f100": 1.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Frischkäse light",
+        "g": 50,
+        "k100": 105,
+        "p100": 8,
+        "c100": 4,
+        "f100": 6,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Reibekäse light",
+        "g": 60,
+        "k100": 264,
+        "p100": 28,
+        "c100": 2,
+        "f100": 16,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Chilisauce",
+        "g": 50,
+        "k100": 30,
+        "p100": 1,
+        "c100": 5,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Butter",
+        "g": 6,
+        "k100": 744,
+        "p100": 0.7,
+        "c100": 0.6,
+        "f100": 82,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Honig",
+        "g": 10,
+        "k100": 304,
+        "p100": 0.3,
+        "c100": 82,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Paprikapulver",
+        "g": 3.0,
+        "k100": 282,
+        "p100": 14,
+        "c100": 19,
+        "f100": 13,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Knoblauch",
+        "g": 6,
+        "k100": 149,
+        "p100": 6.4,
+        "c100": 28,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Gemüsebrühe, Pulver",
+        "g": 2,
+        "k100": 150,
+        "p100": 8,
+        "c100": 15,
+        "f100": 5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Salz",
+        "g": 1.0,
+        "k100": 0,
+        "p100": 0,
+        "c100": 0,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Hähnchen würfeln und mit Paprika, gehacktem Knoblauch und Salz würzen. In einer beschichteten Pfanne vollständig durchbraten.",
+      "Butter, Chilisauce und Honig zugeben und das Hähnchen darin wenden. Herausnehmen. Nudeln trocken abwiegen und nach Packung garen.",
+      "Milch, Frischkäse und Brühenpulver im selben Topf bei niedriger Hitze glattrühren. Käse darin schmelzen lassen; bei Bedarf etwas Nudelwasser ergänzen.",
+      "Nudeln unter die Sauce heben. Buffalo-Hähnchen daraufgeben und nach geplanter Portionszahl verteilen."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt zwei Referenzportionen. Rohzutaten vor dem Garen wiegen, Konserven abgetropft. Die App verkleinert die Portion bei kleinerem Mahlzeitenbudget.",
+    "hpSource": {
+      "profile": "_aussiefitness",
+      "url": "https://www.instagram.com/_aussiefitness/reel/Ddj_AvbTJ8K/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Fassung: Normale trockene Pasta und Milch 1,5 % statt Proteinpasta und Kondensmilch; angepasste Hähnchenmenge. Die Nährwerte sind aus den hier gespeicherten Zutaten neu berechnet und entsprechen nicht den Original-Makros.",
+      "adaptationRu": "Собственная версия ITOGO: состав, продукты и порция адаптированы; пищевая ценность заново рассчитана по сохранённым ингредиентам и отличается от оригинала.",
+      "originalProtein": 60
+    },
+    "nutritionRevision": "aussie-2026-12-25-v1"
+  },
+  {
+    "n": "Buffalo-Ranch-Hähnchen-Taquitos",
+    "cat": "h",
+    "min": 30,
+    "serv": 2,
+    "base": true,
+    "tags": [
+      "high protein",
+      "aussiefitness",
+      "aussie-neu",
+      "meal prep",
+      "hp-huhn",
+      "wraps"
+    ],
+    "proteinMeal": "l",
+    "ing": [
+      {
+        "n": "Hähnchenbrust, roh",
+        "g": 460,
+        "k100": 110,
+        "p100": 23,
+        "c100": 0,
+        "f100": 2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Mini-Weizentortilla",
+        "g": 100,
+        "k100": 310,
+        "p100": 8,
+        "c100": 52,
+        "f100": 7,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Reibekäse light",
+        "g": 60,
+        "k100": 264,
+        "p100": 28,
+        "c100": 2,
+        "f100": 16,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Frischkäse light",
+        "g": 50,
+        "k100": 105,
+        "p100": 8,
+        "c100": 4,
+        "f100": 6,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Chilisauce",
+        "g": 50,
+        "k100": 30,
+        "p100": 1,
+        "c100": 5,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Frühlingszwiebel",
+        "g": 20,
+        "k100": 32,
+        "p100": 1.8,
+        "c100": 4.7,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Ranch-Gewürzmischung",
+        "g": 4,
+        "k100": 280,
+        "p100": 10,
+        "c100": 35,
+        "f100": 7,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Taco-Gewürzmischung",
+        "g": 4,
+        "k100": 280,
+        "p100": 10,
+        "c100": 35,
+        "f100": 7,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Olivenöl",
+        "g": 6,
+        "k100": 884,
+        "p100": 0,
+        "c100": 0,
+        "f100": 100,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Hähnchen dünn schneiden, mit Taco-Gewürz und Öl mischen und vollständig durchbraten. Mit zwei Gabeln fein zerteilen.",
+      "Mit Chilisauce, Frischkäse, Ranch-Gewürz und gehackter Frühlingszwiebel mischen. Bei Bedarf esslöffelweise Wasser ergänzen; die Füllung soll cremig und dick bleiben.",
+      "Mini-Tortillas kurz erwärmen, damit sie biegsam werden. Pro Referenzportion die Füllung und den Käse auf zwei Mini-Tortillas verteilen und eng aufrollen.",
+      "Mit der Naht nach unten in eine beschichtete Pfanne legen und bei mittlerer Hitze rundherum knusprig braten. Zwei Röllchen ergeben eine Referenzportion."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt zwei Referenzportionen. Rohzutaten vor dem Garen wiegen, Konserven abgetropft. Die App verkleinert die Portion bei kleinerem Mahlzeitenbudget.",
+    "hpSource": {
+      "profile": "_aussiefitness",
+      "url": "https://www.instagram.com/_aussiefitness/reel/DblyssGzCQV/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Fassung: Zwei kleine Taquitos mit normalen Mini-Tortillas statt spezieller Low-Carb-Produkte; Mengen neu abgestimmt. Die Nährwerte sind aus den hier gespeicherten Zutaten neu berechnet und entsprechen nicht den Original-Makros.",
+      "adaptationRu": "Собственная версия ITOGO: состав, продукты и порция адаптированы; пищевая ценность заново рассчитана по сохранённым ингредиентам и отличается от оригинала.",
+      "originalProtein": 32
+    },
+    "nutritionRevision": "aussie-2026-12-25-v1"
+  },
+  {
+    "n": "Mini-Pepperoni-Calzone mit Joghurtdip",
+    "cat": "h",
+    "min": 35,
+    "serv": 2,
+    "base": true,
+    "tags": [
+      "high protein",
+      "aussiefitness",
+      "aussie-neu",
+      "meal prep",
+      "wraps"
+    ],
+    "proteinMeal": "l",
+    "ing": [
+      {
+        "n": "Weizenmehl Type 405",
+        "g": 100,
+        "k100": 348,
+        "p100": 10,
+        "c100": 72,
+        "f100": 1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Griechischer Joghurt 0 %",
+        "g": 180,
+        "k100": 59,
+        "p100": 10,
+        "c100": 3.6,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Mozzarella light",
+        "g": 140,
+        "k100": 170,
+        "p100": 24,
+        "c100": 1,
+        "f100": 8,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Geflügelsalami",
+        "g": 70,
+        "k100": 260,
+        "p100": 22,
+        "c100": 2,
+        "f100": 18,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Passierte Tomaten",
+        "g": 80,
+        "k100": 32,
+        "p100": 1.4,
+        "c100": 5,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Körniger Frischkäse light",
+        "g": 100,
+        "k100": 72,
+        "p100": 12.7,
+        "c100": 4,
+        "f100": 0.4,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Backpulver",
+        "g": 4,
+        "k100": 100,
+        "p100": 0,
+        "c100": 25,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Olivenöl",
+        "g": 4,
+        "k100": 884,
+        "p100": 0,
+        "c100": 0,
+        "f100": 100,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Knoblauch",
+        "g": 4,
+        "k100": 149,
+        "p100": 6.4,
+        "c100": 28,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Oregano, getrocknet",
+        "g": 2,
+        "k100": 265,
+        "p100": 9,
+        "c100": 27,
+        "f100": 4,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Salz",
+        "g": 1.0,
+        "k100": 0,
+        "p100": 0,
+        "c100": 0,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Ofen auf 200 °C Ober-/Unterhitze vorheizen. Mehl, Backpulver, Salz und die Hälfte des Oreganos mit etwa der Hälfte des Joghurts zu einem weichen Teig verkneten.",
+      "Körnigen Frischkäse gut abtropfen lassen. Pro Referenzportion zwei kleine Teigkreise ausrollen und dünn mit Tomaten bestreichen. Mit Frischkäse, Mozzarella und Salami füllen.",
+      "Zusammenklappen, die Ränder fest andrücken und mit dem abgewogenen Öl bestreichen. Etwa 18–22 Minuten backen, bis Boden und Teig innen gar sind.",
+      "Restlichen Joghurt mit geriebenem Knoblauch und Oregano verrühren. Zwei Mini-Calzoni mit dem Dip ergeben eine Referenzportion. Das ist eine normale Portion unter 60 g Eiweiß."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt zwei Referenzportionen. Rohzutaten vor dem Garen wiegen, Konserven abgetropft. Die App verkleinert die Portion bei kleinerem Mahlzeitenbudget.",
+    "hpSource": {
+      "profile": "_aussiefitness",
+      "url": "https://www.instagram.com/_aussiefitness/reel/DbDj6HBo9BD/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Fassung: Normales Mehl, zwei kleine Calzoni, zusätzlich Hüttenkäse und Joghurtdip. Keine künstliche Vergrößerung auf 60 g Eiweiß. Die Nährwerte sind aus den hier gespeicherten Zutaten neu berechnet und entsprechen nicht den Original-Makros.",
+      "adaptationRu": "Собственная версия ITOGO: состав, продукты и порция адаптированы; пищевая ценность заново рассчитана по сохранённым ингредиентам и отличается от оригинала.",
+      "originalProtein": 41
+    },
+    "nutritionRevision": "aussie-2026-12-25-v1"
+  },
+  {
+    "n": "Hähnchen-Fajita-Burrito mit Paprika",
+    "cat": "h",
+    "min": 30,
+    "serv": 2,
+    "base": true,
+    "tags": [
+      "high protein",
+      "aussiefitness",
+      "aussie-neu",
+      "meal prep",
+      "hp-huhn",
+      "wraps"
+    ],
+    "proteinMeal": "l",
+    "ing": [
+      {
+        "n": "Hähnchenbrust, roh",
+        "g": 440,
+        "k100": 110,
+        "p100": 23,
+        "c100": 0,
+        "f100": 2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Weizentortilla",
+        "g": 120,
+        "k100": 310,
+        "p100": 8,
+        "c100": 52,
+        "f100": 7,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Reis, roh",
+        "g": 40,
+        "k100": 356,
+        "p100": 7,
+        "c100": 79,
+        "f100": 0.7,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Paprika",
+        "g": 200,
+        "k100": 27,
+        "p100": 1,
+        "c100": 4.5,
+        "f100": 0.3,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Zwiebel",
+        "g": 60,
+        "k100": 40,
+        "p100": 1.1,
+        "c100": 7.6,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Reibekäse light",
+        "g": 50,
+        "k100": 264,
+        "p100": 28,
+        "c100": 2,
+        "f100": 16,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Olivenöl",
+        "g": 6,
+        "k100": 884,
+        "p100": 0,
+        "c100": 0,
+        "f100": 100,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Fajita-Gewürzmischung",
+        "g": 6,
+        "k100": 280,
+        "p100": 10,
+        "c100": 35,
+        "f100": 7,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Passierte Tomaten",
+        "g": 60,
+        "k100": 32,
+        "p100": 1.4,
+        "c100": 5,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Reis trocken abwiegen und nach Packung garen. Paprika und Zwiebel in dünne Streifen schneiden.",
+      "Hähnchen dünn schneiden, mit halbem Fajita-Gewürz und halbem Öl mischen. Vollständig durchbraten und klein schneiden.",
+      "Gemüse im übrigen Öl anbraten. Restliches Gewürz und passierte Tomaten zugeben. Mit Hähnchen und Reis vermengen; überschüssige Flüssigkeit einkochen.",
+      "Tortilla erwärmen, mit Füllung und Käse belegen und die Seiten einklappen. Eng rollen und mit der Naht nach unten in der Pfanne rundherum anrösten."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt zwei Referenzportionen. Rohzutaten vor dem Garen wiegen, Konserven abgetropft. Die App verkleinert die Portion bei kleinerem Mahlzeitenbudget.",
+    "hpSource": {
+      "profile": "_aussiefitness",
+      "url": "https://www.instagram.com/_aussiefitness/reel/DZFXFNuJIP2/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Fassung: Normale Tortilla, trocken gewogener Reis statt Fertigreis und größere Hähnchenportion. Die Nährwerte sind aus den hier gespeicherten Zutaten neu berechnet und entsprechen nicht den Original-Makros.",
+      "adaptationRu": "Собственная версия ITOGO: состав, продукты и порция адаптированы; пищевая ценность заново рассчитана по сохранённым ингредиентам и отличается от оригинала.",
+      "originalProtein": 56
+    },
+    "nutritionRevision": "aussie-2026-12-25-v1"
+  },
+  {
+    "n": "Sweet-Chili-Popcorn-Hähnchen mit Reis",
+    "cat": "h",
+    "min": 35,
+    "serv": 2,
+    "base": true,
+    "tags": [
+      "high protein",
+      "aussiefitness",
+      "aussie-neu",
+      "meal prep",
+      "hp-huhn",
+      "bowls"
+    ],
+    "proteinMeal": "l",
+    "ing": [
+      {
+        "n": "Hähnchenbrust, roh",
+        "g": 480,
+        "k100": 110,
+        "p100": 23,
+        "c100": 0,
+        "f100": 2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Ganze Eier",
+        "g": 100,
+        "k100": 143,
+        "p100": 12.6,
+        "c100": 0.7,
+        "f100": 9.5,
+        "u": "g",
+        "c": "Gericht",
+        "por": 50,
+        "pl": "1 Ei"
+      },
+      {
+        "n": "Reis, roh",
+        "g": 70,
+        "k100": 356,
+        "p100": 7,
+        "c100": 79,
+        "f100": 0.7,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Speisestärke",
+        "g": 24,
+        "k100": 350,
+        "p100": 0.3,
+        "c100": 86,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Sojasauce",
+        "g": 30,
+        "k100": 53,
+        "p100": 8.1,
+        "c100": 4.9,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Sweet-Chili-Sauce",
+        "g": 36,
+        "k100": 180,
+        "p100": 1,
+        "c100": 42,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Honig",
+        "g": 10,
+        "k100": 304,
+        "p100": 0.3,
+        "c100": 82,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Chilisauce",
+        "g": 10,
+        "k100": 30,
+        "p100": 1,
+        "c100": 5,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Knoblauch",
+        "g": 8,
+        "k100": 149,
+        "p100": 6.4,
+        "c100": 28,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Frühlingszwiebel",
+        "g": 20,
+        "k100": 32,
+        "p100": 1.8,
+        "c100": 4.7,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Sesam",
+        "g": 6,
+        "k100": 573,
+        "p100": 17.7,
+        "c100": 11.7,
+        "f100": 49.7,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Olivenöl",
+        "g": 6,
+        "k100": 884,
+        "p100": 0,
+        "c100": 0,
+        "f100": 100,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Schwarzer Pfeffer, gemahlen",
+        "g": 0.4,
+        "k100": 251,
+        "p100": 10,
+        "c100": 38,
+        "f100": 3,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Reis trocken abwiegen und nach Packung kochen. Hähnchen in kleine Stücke schneiden und mit Sojasauce, Pfeffer und den verquirlten ganzen Eiern mischen.",
+      "Nur die abgewogene Stärke zufügen und wenden. Die gesamte Ei-Stärke-Mischung mit dem Hähnchen auf Backpapier verteilen, mit Öl bestreichen und bei 200 °C etwa 18–22 Minuten vollständig durchbacken, einmal wenden.",
+      "Knoblauch mit Sweet-Chili-Sauce, Honig, Chilisauce und einem kleinen Schluck Wasser kurz aufkochen. Die Sauce dicklich einkochen lassen.",
+      "Hähnchen mit der Sauce mischen, auf Reis verteilen und mit Frühlingszwiebel und Sesam bestreuen. Die Berechnung enthält die gesamte abgewogene Panade."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt zwei Referenzportionen. Rohzutaten vor dem Garen wiegen, Konserven abgetropft. Die App verkleinert die Portion bei kleinerem Mahlzeitenbudget.",
+    "hpSource": {
+      "profile": "_aussiefitness",
+      "url": "https://www.instagram.com/_aussiefitness/reel/DY15SxRIQLm/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Fassung: Gesamte Panadenmenge wird mitgerechnet; normale Sweet-Chili-Sauce mit kleinerer Menge, trocken gewogener Reis. Die Nährwerte sind aus den hier gespeicherten Zutaten neu berechnet und entsprechen nicht den Original-Makros.",
+      "adaptationRu": "Собственная версия ITOGO: состав, продукты и порция адаптированы; пищевая ценность заново рассчитана по сохранённым ингредиентам и отличается от оригинала.",
+      "originalProtein": 54
+    },
+    "nutritionRevision": "aussie-2026-12-25-v1"
+  },
+  {
+    "n": "Ofenknoblauch-Hähnchenpasta mit Spinat",
+    "cat": "h",
+    "min": 40,
+    "serv": 2,
+    "base": true,
+    "tags": [
+      "high protein",
+      "aussiefitness",
+      "aussie-neu",
+      "meal prep",
+      "hp-huhn",
+      "pasta"
+    ],
+    "proteinMeal": "l",
+    "ing": [
+      {
+        "n": "Hähnchenbrust, roh",
+        "g": 440,
+        "k100": 110,
+        "p100": 23,
+        "c100": 0,
+        "f100": 2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Nudeln, roh",
+        "g": 90,
+        "k100": 350,
+        "p100": 13,
+        "c100": 70,
+        "f100": 1.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Milch 1,5 %",
+        "g": 160,
+        "k100": 47,
+        "p100": 3.4,
+        "c100": 4.9,
+        "f100": 1.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Frischkäse light",
+        "g": 60,
+        "k100": 105,
+        "p100": 8,
+        "c100": 4,
+        "f100": 6,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Parmesan",
+        "g": 24,
+        "k100": 402,
+        "p100": 32,
+        "c100": 0,
+        "f100": 30,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Spinat",
+        "g": 140,
+        "k100": 23,
+        "p100": 2.9,
+        "c100": 0.6,
+        "f100": 0.4,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Zwiebel",
+        "g": 50,
+        "k100": 40,
+        "p100": 1.1,
+        "c100": 7.6,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Knoblauch",
+        "g": 24,
+        "k100": 149,
+        "p100": 6.4,
+        "c100": 28,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Gemüsebrühe, Pulver",
+        "g": 2,
+        "k100": 150,
+        "p100": 8,
+        "c100": 15,
+        "f100": 5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Olivenöl",
+        "g": 8,
+        "k100": 884,
+        "p100": 0,
+        "c100": 0,
+        "f100": 100,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Paprikapulver",
+        "g": 2,
+        "k100": 282,
+        "p100": 14,
+        "c100": 19,
+        "f100": 13,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Oregano, getrocknet",
+        "g": 1.0,
+        "k100": 265,
+        "p100": 9,
+        "c100": 27,
+        "f100": 4,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Salz",
+        "g": 1.0,
+        "k100": 0,
+        "p100": 0,
+        "c100": 0,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Knoblauchzehen ungeschält mit halbem Öl in ein kleines ofenfestes Gefäß geben. Bei 190 °C Ober-/Unterhitze etwa 25–30 Minuten weich rösten, dann aus der Schale drücken.",
+      "Nudeln trocken abwiegen und nach Packung garen. Hähnchen mit Paprika und Salz würzen und im restlichen Öl vollständig durchbraten, danach herausnehmen.",
+      "Gehackte Zwiebel im Bratensatz anschwitzen. Milch, Frischkäse, Brühenpulver, gerösteten Knoblauch und Oregano zugeben. Bei niedriger Hitze glattrühren.",
+      "Spinat zusammenfallen lassen. Pasta und Hähnchen einrühren, Parmesan zugeben und bei Bedarf etwas Nudelwasser zufügen. Nach geplanter Portionszahl aufteilen."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt zwei Referenzportionen. Rohzutaten vor dem Garen wiegen, Konserven abgetropft. Die App verkleinert die Portion bei kleinerem Mahlzeitenbudget.",
+    "hpSource": {
+      "profile": "_aussiefitness",
+      "url": "https://www.instagram.com/_aussiefitness/reel/DYevLBeTfNV/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Fassung: Normale trockene Pasta und Milch statt australischer Proteinpasta und Kondensmilch. Die Nährwerte sind aus den hier gespeicherten Zutaten neu berechnet und entsprechen nicht den Original-Makros.",
+      "adaptationRu": "Собственная версия ITOGO: состав, продукты и порция адаптированы; пищевая ценность заново рассчитана по сохранённым ингредиентам и отличается от оригинала.",
+      "originalProtein": 66
+    },
+    "nutritionRevision": "aussie-2026-12-25-v1"
+  },
+  {
+    "n": "Rinder-Burrito mit Käsekruste und Chipotle",
+    "cat": "h",
+    "min": 35,
+    "serv": 2,
+    "base": true,
+    "tags": [
+      "high protein",
+      "aussiefitness",
+      "aussie-neu",
+      "meal prep",
+      "hp-rind",
+      "wraps"
+    ],
+    "proteinMeal": "l",
+    "ing": [
+      {
+        "n": "Rinderhack, mager 5 %",
+        "g": 400,
+        "k100": 137,
+        "p100": 21.4,
+        "c100": 0,
+        "f100": 5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Weizentortilla",
+        "g": 100,
+        "k100": 310,
+        "p100": 8,
+        "c100": 52,
+        "f100": 7,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Reis, roh",
+        "g": 40,
+        "k100": 356,
+        "p100": 7,
+        "c100": 79,
+        "f100": 0.7,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Reibekäse light",
+        "g": 60,
+        "k100": 264,
+        "p100": 28,
+        "c100": 2,
+        "f100": 16,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Griechischer Joghurt 0 %",
+        "g": 90,
+        "k100": 59,
+        "p100": 10,
+        "c100": 3.6,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Frischkäse light",
+        "g": 30,
+        "k100": 105,
+        "p100": 8,
+        "c100": 4,
+        "f100": 6,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Zwiebel",
+        "g": 50,
+        "k100": 40,
+        "p100": 1.1,
+        "c100": 7.6,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Passierte Tomaten",
+        "g": 100,
+        "k100": 32,
+        "p100": 1.4,
+        "c100": 5,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Tomatenmark",
+        "g": 20,
+        "k100": 82,
+        "p100": 4.3,
+        "c100": 14,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Chipotle-Paste",
+        "g": 10,
+        "k100": 90,
+        "p100": 2,
+        "c100": 12,
+        "f100": 3,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Mayonnaise light",
+        "g": 8,
+        "k100": 270,
+        "p100": 1,
+        "c100": 10,
+        "f100": 25,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Limettensaft",
+        "g": 16,
+        "k100": 25,
+        "p100": 0.4,
+        "c100": 3,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Koriandergrün",
+        "g": 6,
+        "k100": 23,
+        "p100": 2.1,
+        "c100": 0.9,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Knoblauch",
+        "g": 6,
+        "k100": 149,
+        "p100": 6.4,
+        "c100": 28,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Taco-Gewürzmischung",
+        "g": 4,
+        "k100": 280,
+        "p100": 10,
+        "c100": 35,
+        "f100": 7,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Reis trocken abwiegen und mit einem Teil der Tomaten und etwas Wasser nach Packung garen.",
+      "Hack und gehackte Zwiebel in einer beschichteten Pfanne vollständig durchbraten. Knoblauch, Taco-Gewürz, Chipotle, Tomatenmark und übrige Tomaten zugeben, kurz einkochen.",
+      "Frischkäse mit der Hälfte des Käses und wenig Wasser bei niedriger Hitze schmelzen. Joghurt, Mayonnaise und Limettensaft separat zum Dip verrühren.",
+      "Tortilla mit Reis, Hack, Käsesauce und Koriander füllen und eng rollen. Restlichen Käse in der Pfanne verteilen und den Burrito hineinlegen, bis eine Käsekruste entsteht. Dip dazugeben."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt zwei Referenzportionen. Rohzutaten vor dem Garen wiegen, Konserven abgetropft. Die App verkleinert die Portion bei kleinerem Mahlzeitenbudget.",
+    "hpSource": {
+      "profile": "_aussiefitness",
+      "url": "https://www.instagram.com/_aussiefitness/reel/DX9ST_cz-EL/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Fassung: Normale Tortilla, trockener Reis und selbst gerührte Käsesauce statt Fertig-Nachosauce; weniger Mayonnaise. Die Nährwerte sind aus den hier gespeicherten Zutaten neu berechnet und entsprechen nicht den Original-Makros.",
+      "adaptationRu": "Собственная версия ITOGO: состав, продукты и порция адаптированы; пищевая ценность заново рассчитана по сохранённым ингредиентам и отличается от оригинала.",
+      "originalProtein": 55
+    },
+    "nutritionRevision": "aussie-2026-12-25-v1"
+  },
+  {
+    "n": "Chicken-Bacon-Ranch-Makkaroni",
+    "cat": "h",
+    "min": 30,
+    "serv": 2,
+    "base": true,
+    "tags": [
+      "high protein",
+      "aussiefitness",
+      "aussie-neu",
+      "meal prep",
+      "hp-huhn",
+      "pasta"
+    ],
+    "proteinMeal": "l",
+    "ing": [
+      {
+        "n": "Hähnchenbrust, roh",
+        "g": 400,
+        "k100": 110,
+        "p100": 23,
+        "c100": 0,
+        "f100": 2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Nudeln, roh",
+        "g": 90,
+        "k100": 350,
+        "p100": 13,
+        "c100": 70,
+        "f100": 1.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Bacon, roh",
+        "g": 40,
+        "k100": 300,
+        "p100": 18,
+        "c100": 1,
+        "f100": 25,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Milch 1,5 %",
+        "g": 160,
+        "k100": 47,
+        "p100": 3.4,
+        "c100": 4.9,
+        "f100": 1.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Frischkäse light",
+        "g": 50,
+        "k100": 105,
+        "p100": 8,
+        "c100": 4,
+        "f100": 6,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Reibekäse light",
+        "g": 60,
+        "k100": 264,
+        "p100": 28,
+        "c100": 2,
+        "f100": 16,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Griechischer Joghurt 0 %",
+        "g": 80,
+        "k100": 59,
+        "p100": 10,
+        "c100": 3.6,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "BBQ-Sauce, zuckerreduziert",
+        "g": 30,
+        "k100": 80,
+        "p100": 1,
+        "c100": 17,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Ranch-Gewürzmischung",
+        "g": 4,
+        "k100": 280,
+        "p100": 10,
+        "c100": 35,
+        "f100": 7,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Dill",
+        "g": 6,
+        "k100": 43,
+        "p100": 3.5,
+        "c100": 4.9,
+        "f100": 1.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Zitronensaft",
+        "g": 10,
+        "k100": 22,
+        "p100": 0.4,
+        "c100": 2.5,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Paprikapulver",
+        "g": 2,
+        "k100": 282,
+        "p100": 14,
+        "c100": 19,
+        "f100": 13,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Salz",
+        "g": 0.8,
+        "k100": 0,
+        "p100": 0,
+        "c100": 0,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Bacon roh abwiegen, würfeln und in einer beschichteten Pfanne knusprig braten. Herausnehmen. Hähnchen mit Paprika und Salz im Bratensatz vollständig durchbraten.",
+      "Die trocken gewogenen Makkaroni nach Packung garen. Hähnchen mit BBQ-Sauce mischen und beiseitestellen.",
+      "Milch, Frischkäse, halbes Ranch-Gewürz und Käse bei niedriger Hitze zu einer Sauce rühren. Nudeln, Bacon und Hähnchen unterheben.",
+      "Joghurt, übriges Ranch-Gewürz, gehackten Dill und Zitronensaft verrühren. Pasta aufteilen und den kühlen Ranch-Dip dazugeben."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt zwei Referenzportionen. Rohzutaten vor dem Garen wiegen, Konserven abgetropft. Die App verkleinert die Portion bei kleinerem Mahlzeitenbudget.",
+    "hpSource": {
+      "profile": "_aussiefitness",
+      "url": "https://www.instagram.com/_aussiefitness/reel/DXXlOvDEzcE/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Fassung: Bacon wird roh gewogen; normale Pasta, Milch 1,5 % und kleiner Joghurtdip statt großer Ranch-Mayonnaise-Menge. Die Nährwerte sind aus den hier gespeicherten Zutaten neu berechnet und entsprechen nicht den Original-Makros.",
+      "adaptationRu": "Собственная версия ITOGO: состав, продукты и порция адаптированы; пищевая ценность заново рассчитана по сохранённым ингредиентам и отличается от оригинала.",
+      "originalProtein": 69
+    },
+    "nutritionRevision": "aussie-2026-12-25-v1"
+  },
+  {
+    "n": "Pepperoni-Pizza mit gefülltem Käserand",
+    "cat": "h",
+    "min": 35,
+    "serv": 2,
+    "base": true,
+    "tags": [
+      "high protein",
+      "aussiefitness",
+      "aussie-neu",
+      "meal prep",
+      "pizza"
+    ],
+    "proteinMeal": "l",
+    "ing": [
+      {
+        "n": "Weizenmehl Type 405",
+        "g": 150,
+        "k100": 348,
+        "p100": 10,
+        "c100": 72,
+        "f100": 1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Griechischer Joghurt 0 %",
+        "g": 200,
+        "k100": 59,
+        "p100": 10,
+        "c100": 3.6,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Mozzarella light",
+        "g": 260,
+        "k100": 170,
+        "p100": 24,
+        "c100": 1,
+        "f100": 8,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Geflügelsalami",
+        "g": 60,
+        "k100": 260,
+        "p100": 22,
+        "c100": 2,
+        "f100": 18,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Passierte Tomaten",
+        "g": 120,
+        "k100": 32,
+        "p100": 1.4,
+        "c100": 5,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Backpulver",
+        "g": 4,
+        "k100": 100,
+        "p100": 0,
+        "c100": 25,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Oregano, getrocknet",
+        "g": 2,
+        "k100": 265,
+        "p100": 9,
+        "c100": 27,
+        "f100": 4,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Knoblauch",
+        "g": 4,
+        "k100": 149,
+        "p100": 6.4,
+        "c100": 28,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Salz",
+        "g": 1.0,
+        "k100": 0,
+        "p100": 0,
+        "c100": 0,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Ofen mit Blech auf 220 °C Ober-/Unterhitze vorheizen. Mehl, Backpulver, Salz und Joghurt zu einem weichen Teig verkneten.",
+      "Je Referenzportion einen kleinen Pizzaboden ausrollen. Etwa ein Drittel des Mozzarellas in Streifen am Rand verteilen und den Teigrand dicht darüber einschlagen.",
+      "Tomaten mit Knoblauch und Oregano würzen. Boden bestreichen, mit restlichem Mozzarella und Salami belegen.",
+      "Auf Backpapier auf das heiße Blech ziehen und etwa 15–20 Minuten backen, bis der Boden und der gefüllte Rand innen gar sind. Eine kleine Pizza ist die Referenzportion, keine riesige Familienpizza."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt zwei Referenzportionen. Rohzutaten vor dem Garen wiegen, Konserven abgetropft. Die App verkleinert die Portion bei kleinerem Mahlzeitenbudget.",
+    "hpSource": {
+      "profile": "_aussiefitness",
+      "url": "https://www.instagram.com/_aussiefitness/reel/DW4h4iNk7TL/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Fassung: Eine kleine Pizza statt der 1.375-kcal-Familienpizza, normales Mehl und Light-Mozzarella. Die Eiweißmenge wird nicht künstlich hochskaliert. Die Nährwerte sind aus den hier gespeicherten Zutaten neu berechnet und entsprechen nicht den Original-Makros.",
+      "adaptationRu": "Собственная версия ITOGO: состав, продукты и порция адаптированы; пищевая ценность заново рассчитана по сохранённым ингредиентам и отличается от оригинала.",
+      "originalProtein": 135,
+      "originalProteinBasis": "ganze große Pizza im Original"
+    },
+    "nutritionRevision": "aussie-2026-12-25-v1"
+  },
+  {
+    "n": "Rinder-Crunchwrap mit Joghurt und Salat",
+    "cat": "h",
+    "min": 30,
+    "serv": 2,
+    "base": true,
+    "tags": [
+      "high protein",
+      "aussiefitness",
+      "aussie-neu",
+      "meal prep",
+      "hp-rind",
+      "wraps"
+    ],
+    "proteinMeal": "l",
+    "ing": [
+      {
+        "n": "Rinderhack, mager 5 %",
+        "g": 420,
+        "k100": 137,
+        "p100": 21.4,
+        "c100": 0,
+        "f100": 5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Weizentortilla",
+        "g": 100,
+        "k100": 310,
+        "p100": 8,
+        "c100": 52,
+        "f100": 7,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Mini-Weizentortilla",
+        "g": 40,
+        "k100": 310,
+        "p100": 8,
+        "c100": 52,
+        "f100": 7,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Reibekäse light",
+        "g": 50,
+        "k100": 264,
+        "p100": 28,
+        "c100": 2,
+        "f100": 16,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Griechischer Joghurt 0 %",
+        "g": 140,
+        "k100": 59,
+        "p100": 10,
+        "c100": 3.6,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Frischkäse light",
+        "g": 40,
+        "k100": 105,
+        "p100": 8,
+        "c100": 4,
+        "f100": 6,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Zwiebel",
+        "g": 50,
+        "k100": 40,
+        "p100": 1.1,
+        "c100": 7.6,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Tomate",
+        "g": 120,
+        "k100": 18,
+        "p100": 0.9,
+        "c100": 2.7,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Blattsalat",
+        "g": 50,
+        "k100": 14,
+        "p100": 1.4,
+        "c100": 1.3,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Tomatenmark",
+        "g": 20,
+        "k100": 82,
+        "p100": 4.3,
+        "c100": 14,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Taco-Gewürzmischung",
+        "g": 4,
+        "k100": 280,
+        "p100": 10,
+        "c100": 35,
+        "f100": 7,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Die Mini-Tortilla in einer trockenen Pfanne knusprig rösten. Herausnehmen. Hack und Zwiebel darin vollständig durchbraten und mit Taco-Gewürz und Tomatenmark würzen.",
+      "Frischkäse und geriebenen Käse mit wenig Wasser bei niedriger Hitze zu einer dicklichen Sauce rühren. Tomate würfeln, Salat klein schneiden.",
+      "Große Tortilla erwärmen. Hack, Käsesauce und knusprige Mini-Tortilla mittig aufschichten; Tomate, Salat und Joghurt daraufgeben. Dabei etwas Joghurt als Dip zurückhalten.",
+      "Ränder nach innen falten und mit der Naht nach unten in die Pfanne legen. Von beiden Seiten bei mittlerer Hitze goldbraun rösten. Restlichen Joghurt dazugeben."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt zwei Referenzportionen. Rohzutaten vor dem Garen wiegen, Konserven abgetropft. Die App verkleinert die Portion bei kleinerem Mahlzeitenbudget.",
+    "hpSource": {
+      "profile": "_aussiefitness",
+      "url": "https://www.instagram.com/_aussiefitness/reel/DWRFNMqk12J/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Fassung: Normale Tortillas und selbst gerührte Käsesauce statt Protein-Chips und Fertigsauce; größere magere Hackportion. Die Nährwerte sind aus den hier gespeicherten Zutaten neu berechnet und entsprechen nicht den Original-Makros.",
+      "adaptationRu": "Собственная версия ITOGO: состав, продукты и порция адаптированы; пищевая ценность заново рассчитана по сохранённым ингредиентам и отличается от оригинала.",
+      "originalProtein": 67
+    },
+    "nutritionRevision": "aussie-2026-12-25-v1"
+  },
+  {
+    "n": "Knoblauch-Parmesan-Hähnchen mit Ofenkartoffeln",
+    "cat": "h",
+    "min": 40,
+    "serv": 2,
+    "base": true,
+    "tags": [
+      "high protein",
+      "aussiefitness",
+      "aussie-neu",
+      "meal prep",
+      "hp-huhn"
+    ],
+    "proteinMeal": "l",
+    "ing": [
+      {
+        "n": "Hähnchenbrust, roh",
+        "g": 440,
+        "k100": 110,
+        "p100": 23,
+        "c100": 0,
+        "f100": 2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Kartoffeln, roh",
+        "g": 360,
+        "k100": 77,
+        "p100": 2,
+        "c100": 15.4,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Milch 1,5 %",
+        "g": 160,
+        "k100": 47,
+        "p100": 3.4,
+        "c100": 4.9,
+        "f100": 1.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Frischkäse light",
+        "g": 50,
+        "k100": 105,
+        "p100": 8,
+        "c100": 4,
+        "f100": 6,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Reibekäse light",
+        "g": 50,
+        "k100": 264,
+        "p100": 28,
+        "c100": 2,
+        "f100": 16,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Parmesan",
+        "g": 20,
+        "k100": 402,
+        "p100": 32,
+        "c100": 0,
+        "f100": 30,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Knoblauch",
+        "g": 10,
+        "k100": 149,
+        "p100": 6.4,
+        "c100": 28,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Zitronensaft",
+        "g": 16,
+        "k100": 22,
+        "p100": 0.4,
+        "c100": 2.5,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Olivenöl",
+        "g": 8,
+        "k100": 884,
+        "p100": 0,
+        "c100": 0,
+        "f100": 100,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Petersilie",
+        "g": 6,
+        "k100": 36,
+        "p100": 3,
+        "c100": 3,
+        "f100": 0.8,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Paprikapulver",
+        "g": 2,
+        "k100": 282,
+        "p100": 14,
+        "c100": 19,
+        "f100": 13,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Oregano, getrocknet",
+        "g": 1.0,
+        "k100": 265,
+        "p100": 9,
+        "c100": 27,
+        "f100": 4,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Salz",
+        "g": 1.4,
+        "k100": 0,
+        "p100": 0,
+        "c100": 0,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Kartoffeln roh abwiegen, klein würfeln und mit halbem Öl, Paprika und Salz mischen. Bei 210 °C Ober-/Unterhitze etwa 25–30 Minuten backen, einmal wenden.",
+      "Hähnchen würfeln und im übrigen Öl vollständig durchbraten. Gehackten Knoblauch kurz mitbraten.",
+      "Milch, Frischkäse und Parmesan zugeben, bei niedriger Hitze glattrühren. Mit Zitronensaft und Oregano abschmecken.",
+      "Kartoffeln und Hähnchen aufteilen und mit dem geriebenen Käse bestreuen. Kurz unter dem Backofengrill schmelzen lassen und Petersilie darübergeben."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt zwei Referenzportionen. Rohzutaten vor dem Garen wiegen, Konserven abgetropft. Die App verkleinert die Portion bei kleinerem Mahlzeitenbudget.",
+    "hpSource": {
+      "profile": "_aussiefitness",
+      "url": "https://www.instagram.com/_aussiefitness/reel/DVRgjXOk1ve/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Fassung: Normale rohe Kartoffeln statt spezieller Low-Carb-Sorte; Milch 1,5 % ersetzt Kondensmilch. Die Nährwerte sind aus den hier gespeicherten Zutaten neu berechnet und entsprechen nicht den Original-Makros.",
+      "adaptationRu": "Собственная версия ITOGO: состав, продукты и порция адаптированы; пищевая ценность заново рассчитана по сохранённым ингредиентам и отличается от оригинала.",
+      "originalProtein": 75
+    },
+    "nutritionRevision": "aussie-2026-12-25-v1"
+  },
+  {
+    "n": "Honig-Chipotle-Hähnchen-Makkaroni",
+    "cat": "h",
+    "min": 30,
+    "serv": 2,
+    "base": true,
+    "tags": [
+      "high protein",
+      "aussiefitness",
+      "aussie-neu",
+      "meal prep",
+      "hp-huhn",
+      "pasta"
+    ],
+    "proteinMeal": "l",
+    "ing": [
+      {
+        "n": "Hähnchenbrust, roh",
+        "g": 440,
+        "k100": 110,
+        "p100": 23,
+        "c100": 0,
+        "f100": 2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Nudeln, roh",
+        "g": 90,
+        "k100": 350,
+        "p100": 13,
+        "c100": 70,
+        "f100": 1.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Milch 1,5 %",
+        "g": 160,
+        "k100": 47,
+        "p100": 3.4,
+        "c100": 4.9,
+        "f100": 1.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Frischkäse light",
+        "g": 50,
+        "k100": 105,
+        "p100": 8,
+        "c100": 4,
+        "f100": 6,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Reibekäse light",
+        "g": 60,
+        "k100": 264,
+        "p100": 28,
+        "c100": 2,
+        "f100": 16,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Chipotle-Paste",
+        "g": 20,
+        "k100": 90,
+        "p100": 2,
+        "c100": 12,
+        "f100": 3,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Honig",
+        "g": 14,
+        "k100": 304,
+        "p100": 0.3,
+        "c100": 82,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Butter",
+        "g": 6,
+        "k100": 744,
+        "p100": 0.7,
+        "c100": 0.6,
+        "f100": 82,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Knoblauch",
+        "g": 6,
+        "k100": 149,
+        "p100": 6.4,
+        "c100": 28,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Petersilie",
+        "g": 6,
+        "k100": 36,
+        "p100": 3,
+        "c100": 3,
+        "f100": 0.8,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Gemüsebrühe, Pulver",
+        "g": 2,
+        "k100": 150,
+        "p100": 8,
+        "c100": 15,
+        "f100": 5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Paprikapulver",
+        "g": 2,
+        "k100": 282,
+        "p100": 14,
+        "c100": 19,
+        "f100": 13,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Hähnchen würfeln, mit Paprika, gehacktem Knoblauch und halber Chipotle-Paste mischen. In der Butter vollständig durchbraten.",
+      "Honig und einen kleinen Schluck Wasser zufügen und das Hähnchen darin wenden. Herausnehmen. Die trocken gewogenen Makkaroni nach Packung garen.",
+      "Milch, Frischkäse, Brühenpulver und übrige Chipotle-Paste bei niedriger Hitze glattrühren. Den Käse darin schmelzen lassen.",
+      "Makkaroni unter die Sauce heben. Hähnchen darauf verteilen und mit Petersilie bestreuen. Schärfe durch weniger Chipotle und etwas mehr Wasser anpassen."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt zwei Referenzportionen. Rohzutaten vor dem Garen wiegen, Konserven abgetropft. Die App verkleinert die Portion bei kleinerem Mahlzeitenbudget.",
+    "hpSource": {
+      "profile": "_aussiefitness",
+      "url": "https://www.instagram.com/_aussiefitness/reel/DUEPftok5t1/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Fassung: Normale Pasta und Milch, weniger Honig und Fett; Chipotle-Paste statt spezieller Fertigsaucen. Die Nährwerte sind aus den hier gespeicherten Zutaten neu berechnet und entsprechen nicht den Original-Makros.",
+      "adaptationRu": "Собственная версия ITOGO: состав, продукты и порция адаптированы; пищевая ценность заново рассчитана по сохранённым ингредиентам и отличается от оригинала.",
+      "originalProtein": 61.5
+    },
+    "nutritionRevision": "aussie-2026-12-25-v1"
+  },
+  {
+    "n": "Queso-Hähnchen-Reis-Burrito mit Tomatensalsa",
+    "cat": "h",
+    "min": 30,
+    "serv": 2,
+    "base": true,
+    "tags": [
+      "high protein",
+      "aussiefitness",
+      "aussie-neu",
+      "meal prep",
+      "hp-huhn",
+      "wraps"
+    ],
+    "proteinMeal": "l",
+    "ing": [
+      {
+        "n": "Hähnchenbrust, roh",
+        "g": 420,
+        "k100": 110,
+        "p100": 23,
+        "c100": 0,
+        "f100": 2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Reis, roh",
+        "g": 40,
+        "k100": 356,
+        "p100": 7,
+        "c100": 79,
+        "f100": 0.7,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Weizentortilla",
+        "g": 110,
+        "k100": 310,
+        "p100": 8,
+        "c100": 52,
+        "f100": 7,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Körniger Frischkäse light",
+        "g": 160,
+        "k100": 72,
+        "p100": 12.7,
+        "c100": 4,
+        "f100": 0.4,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Reibekäse light",
+        "g": 60,
+        "k100": 264,
+        "p100": 28,
+        "c100": 2,
+        "f100": 16,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Passierte Tomaten",
+        "g": 60,
+        "k100": 32,
+        "p100": 1.4,
+        "c100": 5,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Tomate",
+        "g": 100,
+        "k100": 18,
+        "p100": 0.9,
+        "c100": 2.7,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Zwiebel",
+        "g": 30,
+        "k100": 40,
+        "p100": 1.1,
+        "c100": 7.6,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Jalapeño",
+        "g": 8,
+        "k100": 29,
+        "p100": 0.9,
+        "c100": 3.7,
+        "f100": 0.4,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Limettensaft",
+        "g": 16,
+        "k100": 25,
+        "p100": 0.4,
+        "c100": 3,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Koriandergrün",
+        "g": 6,
+        "k100": 23,
+        "p100": 2.1,
+        "c100": 0.9,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Taco-Gewürzmischung",
+        "g": 4,
+        "k100": 280,
+        "p100": 10,
+        "c100": 35,
+        "f100": 7,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Olivenöl",
+        "g": 6,
+        "k100": 884,
+        "p100": 0,
+        "c100": 0,
+        "f100": 100,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Reis trocken abwiegen und nach Packung garen. Hähnchen dünn schneiden, mit Taco-Gewürz und Öl mischen und vollständig durchbraten. Klein schneiden.",
+      "Körnigen Frischkäse mit passierten Tomaten glatt pürieren, bei niedriger Hitze erwärmen und den Käse darin schmelzen lassen. Nicht sprudelnd kochen.",
+      "Tomate, Zwiebel und entkernte Jalapeño sehr fein schneiden. Mit Limettensaft und Koriander zur Salsa mischen.",
+      "Tortilla erwärmen, Reis, Hähnchen, Käsesauce und gut abgetropfte Salsa darauf verteilen. Eng rollen und mit der Naht nach unten rundherum knusprig anrösten."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt zwei Referenzportionen. Rohzutaten vor dem Garen wiegen, Konserven abgetropft. Die App verkleinert die Portion bei kleinerem Mahlzeitenbudget.",
+    "hpSource": {
+      "profile": "_aussiefitness",
+      "url": "https://www.instagram.com/_aussiefitness/reel/DTz7_2ikwYz/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Fassung: Selbst gemachter Hüttenkäse-Queso statt Nachosauce und Käsepulver; normale Tortilla und trockener Reis. Die Nährwerte sind aus den hier gespeicherten Zutaten neu berechnet und entsprechen nicht den Original-Makros.",
+      "adaptationRu": "Собственная версия ITOGO: состав, продукты и порция адаптированы; пищевая ценность заново рассчитана по сохранённым ингредиентам и отличается от оригинала.",
+      "originalProtein": 53
+    },
+    "nutritionRevision": "aussie-2026-12-25-v1"
+  },
+  {
+    "n": "Frühstücks-Crunchwrap mit Rind und ganzen Eiern",
+    "cat": "f",
+    "min": 30,
+    "serv": 2,
+    "base": true,
+    "tags": [
+      "high protein",
+      "aussiefitness",
+      "aussie-neu",
+      "meal prep",
+      "hp-rind",
+      "wraps"
+    ],
+    "proteinMeal": "b",
+    "ing": [
+      {
+        "n": "Rinderhack, mager 5 %",
+        "g": 280,
+        "k100": 137,
+        "p100": 21.4,
+        "c100": 0,
+        "f100": 5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Ganze Eier",
+        "g": 200,
+        "k100": 143,
+        "p100": 12.6,
+        "c100": 0.7,
+        "f100": 9.5,
+        "u": "g",
+        "c": "Gericht",
+        "por": 50,
+        "pl": "1 Ei"
+      },
+      {
+        "n": "Weizentortilla",
+        "g": 100,
+        "k100": 310,
+        "p100": 8,
+        "c100": 52,
+        "f100": 7,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Körniger Frischkäse light",
+        "g": 120,
+        "k100": 72,
+        "p100": 12.7,
+        "c100": 4,
+        "f100": 0.4,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Reibekäse light",
+        "g": 40,
+        "k100": 264,
+        "p100": 28,
+        "c100": 2,
+        "f100": 16,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Bacon, roh",
+        "g": 30,
+        "k100": 300,
+        "p100": 18,
+        "c100": 1,
+        "f100": 25,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Zwiebel",
+        "g": 40,
+        "k100": 40,
+        "p100": 1.1,
+        "c100": 7.6,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Tomatenmark",
+        "g": 20,
+        "k100": 82,
+        "p100": 4.3,
+        "c100": 14,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Chilisauce",
+        "g": 20,
+        "k100": 30,
+        "p100": 1,
+        "c100": 5,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Taco-Gewürzmischung",
+        "g": 4,
+        "k100": 280,
+        "p100": 10,
+        "c100": 35,
+        "f100": 7,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Frühlingszwiebel",
+        "g": 10,
+        "k100": 32,
+        "p100": 1.8,
+        "c100": 4.7,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Bacon roh abwiegen und mit der gehackten Zwiebel in einer beschichteten Pfanne anbraten. Hack zugeben und vollständig durchgaren.",
+      "Tomatenmark, Taco-Gewürz und Chilisauce zufügen. Ganze Eier mit dem körnigen Frischkäse verquirlen und separat unter Rühren vollständig stocken lassen.",
+      "Tortilla erwärmen und Hack, Rührei, Käse und Frühlingszwiebel mittig daraufgeben. Die Ränder dicht nach innen falten.",
+      "Mit der Naht nach unten in eine beschichtete Pfanne legen und bei mittlerer Hitze beidseitig goldbraun rösten. Pro Referenzportion sind zwei ganze Eier vorgesehen."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt zwei Referenzportionen. Rohzutaten vor dem Garen wiegen, Konserven abgetropft. Die App verkleinert die Portion bei kleinerem Mahlzeitenbudget.",
+    "hpSource": {
+      "profile": "_aussiefitness",
+      "url": "https://www.instagram.com/_aussiefitness/reel/DTh7ZBdEfTl/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Fassung: Ausschließlich ganze Eier und normale Tortilla; Fett und Käsemenge verkleinert, Bacon roh bilanziert. Die Nährwerte sind aus den hier gespeicherten Zutaten neu berechnet und entsprechen nicht den Original-Makros.",
+      "adaptationRu": "Собственная версия ITOGO: состав, продукты и порция адаптированы; пищевая ценность заново рассчитана по сохранённым ингредиентам и отличается от оригинала.",
+      "originalProtein": 66
+    },
+    "nutritionRevision": "aussie-2026-12-25-v1"
+  },
+  {
+    "n": "Cremiges Knoblauch-Parmesan-Hähnchen mit Reis",
+    "cat": "h",
+    "min": 30,
+    "serv": 2,
+    "base": true,
+    "tags": [
+      "high protein",
+      "aussiefitness",
+      "aussie-neu",
+      "meal prep",
+      "hp-huhn",
+      "bowls"
+    ],
+    "proteinMeal": "l",
+    "ing": [
+      {
+        "n": "Hähnchenbrust, roh",
+        "g": 480,
+        "k100": 110,
+        "p100": 23,
+        "c100": 0,
+        "f100": 2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Reis, roh",
+        "g": 80,
+        "k100": 356,
+        "p100": 7,
+        "c100": 79,
+        "f100": 0.7,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Milch 1,5 %",
+        "g": 180,
+        "k100": 47,
+        "p100": 3.4,
+        "c100": 4.9,
+        "f100": 1.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Frischkäse light",
+        "g": 50,
+        "k100": 105,
+        "p100": 8,
+        "c100": 4,
+        "f100": 6,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Parmesan",
+        "g": 24,
+        "k100": 402,
+        "p100": 32,
+        "c100": 0,
+        "f100": 30,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Spinat",
+        "g": 120,
+        "k100": 23,
+        "p100": 2.9,
+        "c100": 0.6,
+        "f100": 0.4,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Zwiebel",
+        "g": 50,
+        "k100": 40,
+        "p100": 1.1,
+        "c100": 7.6,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Knoblauch",
+        "g": 10,
+        "k100": 149,
+        "p100": 6.4,
+        "c100": 28,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Butter",
+        "g": 6,
+        "k100": 744,
+        "p100": 0.7,
+        "c100": 0.6,
+        "f100": 82,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Gemüsebrühe, Pulver",
+        "g": 2,
+        "k100": 150,
+        "p100": 8,
+        "c100": 15,
+        "f100": 5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Paprikapulver",
+        "g": 2,
+        "k100": 282,
+        "p100": 14,
+        "c100": 19,
+        "f100": 13,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Oregano, getrocknet",
+        "g": 1.0,
+        "k100": 265,
+        "p100": 9,
+        "c100": 27,
+        "f100": 4,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Salz",
+        "g": 1.0,
+        "k100": 0,
+        "p100": 0,
+        "c100": 0,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Reis trocken abwiegen und mit Wasser und halbem Brühenpulver nach Packung garen.",
+      "Hähnchen dünn schneiden und mit Paprika und Salz würzen. In der Butter vollständig durchbraten, dann herausnehmen.",
+      "Gehackte Zwiebel und Knoblauch im Bratensatz anschwitzen. Milch, Frischkäse, restliches Brühenpulver und Oregano zugeben und bei niedriger Hitze glattrühren.",
+      "Spinat zusammenfallen lassen, Parmesan einrühren und Hähnchen in der Sauce kurz erhitzen. Mit Reis nach geplanter Portionszahl verteilen."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt zwei Referenzportionen. Rohzutaten vor dem Garen wiegen, Konserven abgetropft. Die App verkleinert die Portion bei kleinerem Mahlzeitenbudget.",
+    "hpSource": {
+      "profile": "_aussiefitness",
+      "url": "https://www.instagram.com/_aussiefitness/reel/DTP7N62E2QA/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Fassung: Reis trocken gewogen, Milch und Frischkäse statt australischer Kondensmilch. Die Nährwerte sind aus den hier gespeicherten Zutaten neu berechnet und entsprechen nicht den Original-Makros.",
+      "adaptationRu": "Собственная версия ITOGO: состав, продукты и порция адаптированы; пищевая ценность заново рассчитана по сохранённым ингредиентам и отличается от оригинала.",
+      "originalProtein": 62
+    },
+    "nutritionRevision": "aussie-2026-12-25-v1"
+  },
+  {
+    "n": "Butter-Chicken-Burrito mit Kurkumareis",
+    "cat": "h",
+    "min": 35,
+    "serv": 2,
+    "base": true,
+    "tags": [
+      "high protein",
+      "aussiefitness",
+      "aussie-neu",
+      "meal prep",
+      "hp-huhn",
+      "wraps"
+    ],
+    "proteinMeal": "l",
+    "ing": [
+      {
+        "n": "Hähnchenbrust, roh",
+        "g": 440,
+        "k100": 110,
+        "p100": 23,
+        "c100": 0,
+        "f100": 2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Weizentortilla",
+        "g": 110,
+        "k100": 310,
+        "p100": 8,
+        "c100": 52,
+        "f100": 7,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Reis, roh",
+        "g": 40,
+        "k100": 356,
+        "p100": 7,
+        "c100": 79,
+        "f100": 0.7,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Griechischer Joghurt 0 %",
+        "g": 140,
+        "k100": 59,
+        "p100": 10,
+        "c100": 3.6,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Passierte Tomaten",
+        "g": 200,
+        "k100": 32,
+        "p100": 1.4,
+        "c100": 5,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Zwiebel",
+        "g": 50,
+        "k100": 40,
+        "p100": 1.1,
+        "c100": 7.6,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Knoblauch",
+        "g": 8,
+        "k100": 149,
+        "p100": 6.4,
+        "c100": 28,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Ingwer",
+        "g": 8,
+        "k100": 80,
+        "p100": 1.8,
+        "c100": 16,
+        "f100": 0.8,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Butter",
+        "g": 8,
+        "k100": 744,
+        "p100": 0.7,
+        "c100": 0.6,
+        "f100": 82,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Garam Masala",
+        "g": 4,
+        "k100": 330,
+        "p100": 12,
+        "c100": 30,
+        "f100": 15,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Kurkuma, gemahlen",
+        "g": 1.0,
+        "k100": 312,
+        "p100": 10,
+        "c100": 44,
+        "f100": 3,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Kreuzkümmel, gemahlen",
+        "g": 1.0,
+        "k100": 375,
+        "p100": 18,
+        "c100": 34,
+        "f100": 22,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Paprikapulver",
+        "g": 2,
+        "k100": 282,
+        "p100": 14,
+        "c100": 19,
+        "f100": 13,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Koriandergrün",
+        "g": 6,
+        "k100": 23,
+        "p100": 2.1,
+        "c100": 0.9,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Salz",
+        "g": 1.2,
+        "k100": 0,
+        "p100": 0,
+        "c100": 0,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Reis trocken abwiegen und mit Kurkuma nach Packung garen. Hähnchen würfeln und mit der Hälfte des Joghurts und der Gewürze vermengen.",
+      "Zwiebel, Knoblauch und Ingwer fein hacken und in Butter anschwitzen. Restliche Gewürze und passierte Tomaten zugeben und fünf Minuten köcheln.",
+      "Hähnchen mit Marinade zufügen und bei sanfter Hitze etwa 12–15 Minuten vollständig durchgaren. Sauce dicklich einkochen. Vom Herd nehmen und restlichen Joghurt einrühren.",
+      "Tortilla erwärmen, mit Reis, dicklicher Hähnchenfüllung und Koriander belegen. Eng rollen und in der Pfanne kurz anrösten."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt zwei Referenzportionen. Rohzutaten vor dem Garen wiegen, Konserven abgetropft. Die App verkleinert die Portion bei kleinerem Mahlzeitenbudget.",
+    "hpSource": {
+      "profile": "_aussiefitness",
+      "url": "https://www.instagram.com/_aussiefitness/reel/DSpQOpFk_K1/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Fassung: Normale Tortilla, trocken gewogener Reis, Joghurt statt Sahne und weniger Butter. Die Nährwerte sind aus den hier gespeicherten Zutaten neu berechnet und entsprechen nicht den Original-Makros.",
+      "adaptationRu": "Собственная версия ITOGO: состав, продукты и порция адаптированы; пищевая ценность заново рассчитана по сохранённым ингредиентам и отличается от оригинала.",
+      "originalProtein": 58
+    },
+    "nutritionRevision": "aussie-2026-12-25-v1"
+  },
+  {
+    "n": "Knusprige Cheeseburger-Röllchen",
+    "cat": "h",
+    "min": 30,
+    "serv": 2,
+    "base": true,
+    "tags": [
+      "high protein",
+      "aussiefitness",
+      "aussie-neu",
+      "meal prep",
+      "hp-rind",
+      "wraps"
+    ],
+    "proteinMeal": "l",
+    "ing": [
+      {
+        "n": "Rinderhack, mager 5 %",
+        "g": 480,
+        "k100": 137,
+        "p100": 21.4,
+        "c100": 0,
+        "f100": 5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Mini-Weizentortilla",
+        "g": 100,
+        "k100": 310,
+        "p100": 8,
+        "c100": 52,
+        "f100": 7,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Reibekäse light",
+        "g": 70,
+        "k100": 264,
+        "p100": 28,
+        "c100": 2,
+        "f100": 16,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Bacon, roh",
+        "g": 30,
+        "k100": 300,
+        "p100": 18,
+        "c100": 1,
+        "f100": 25,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Zwiebel",
+        "g": 50,
+        "k100": 40,
+        "p100": 1.1,
+        "c100": 7.6,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Gewürzgurke, abgetropft",
+        "g": 40,
+        "k100": 20,
+        "p100": 0.5,
+        "c100": 3,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Ketchup, zuckerreduziert",
+        "g": 24,
+        "k100": 50,
+        "p100": 1,
+        "c100": 10,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Senf",
+        "g": 16,
+        "k100": 91,
+        "p100": 6,
+        "c100": 4,
+        "f100": 5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Mayonnaise light",
+        "g": 20,
+        "k100": 270,
+        "p100": 1,
+        "c100": 10,
+        "f100": 25,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Knoblauch",
+        "g": 6,
+        "k100": 149,
+        "p100": 6.4,
+        "c100": 28,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Paprikapulver",
+        "g": 2,
+        "k100": 282,
+        "p100": 14,
+        "c100": 19,
+        "f100": 13,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Salz",
+        "g": 1.0,
+        "k100": 0,
+        "p100": 0,
+        "c100": 0,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Bacon roh abwiegen und mit gehackter Zwiebel in einer beschichteten Pfanne anbraten. Hack zugeben, krümelig zerteilen und vollständig durchgaren.",
+      "Knoblauch und Paprika kurz mitbraten. Halben Senf und Ketchup unterrühren. Fein gewürfelte Gurken und die Hälfte des Käses zugeben und kurz schmelzen lassen.",
+      "Mini-Tortillas erwärmen. Pro Referenzportion die Füllung und den übrigen Käse auf zwei Tortillas verteilen und eng aufrollen.",
+      "Röllchen mit der Naht nach unten in die Pfanne legen und rundherum anrösten. Restlichen Ketchup und Senf mit Mayonnaise zum Dip verrühren. Zwei Röllchen sind eine Referenzportion."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt zwei Referenzportionen. Rohzutaten vor dem Garen wiegen, Konserven abgetropft. Die App verkleinert die Portion bei kleinerem Mahlzeitenbudget.",
+    "hpSource": {
+      "profile": "_aussiefitness",
+      "url": "https://www.instagram.com/_aussiefitness/reel/DSS5f41k1fV/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Fassung: Zwei kleine Rollen statt einer großen; normales Rinderhack 5 %, Bacon roh und kleiner Burgersaucen-Dip. Die Nährwerte sind aus den hier gespeicherten Zutaten neu berechnet und entsprechen nicht den Original-Makros.",
+      "adaptationRu": "Собственная версия ITOGO: состав, продукты и порция адаптированы; пищевая ценность заново рассчитана по сохранённым ингредиентам и отличается от оригинала.",
+      "originalProtein": 45
+    },
+    "nutritionRevision": "aussie-2026-12-25-v1"
+  },
+  {
+    "n": "Vegetarische Hüttenkäse-Makkaroni",
+    "cat": "h",
+    "min": 25,
+    "serv": 2,
+    "base": true,
+    "tags": [
+      "high protein",
+      "aussiefitness",
+      "aussie-neu",
+      "meal prep",
+      "hp-vegetarisch",
+      "vegetarisch",
+      "pasta"
+    ],
+    "proteinMeal": "l",
+    "ing": [
+      {
+        "n": "Nudeln, roh",
+        "g": 100,
+        "k100": 350,
+        "p100": 13,
+        "c100": 70,
+        "f100": 1.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Körniger Frischkäse light",
+        "g": 500,
+        "k100": 72,
+        "p100": 12.7,
+        "c100": 4,
+        "f100": 0.4,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Reibekäse light (mikrobielles Lab)",
+        "g": 140,
+        "k100": 264,
+        "p100": 28,
+        "c100": 2,
+        "f100": 16,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Milch 1,5 %",
+        "g": 160,
+        "k100": 47,
+        "p100": 3.4,
+        "c100": 4.9,
+        "f100": 1.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Hefeflocken",
+        "g": 10,
+        "k100": 340,
+        "p100": 47,
+        "c100": 19,
+        "f100": 5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Gemüsebrühe, Pulver",
+        "g": 2,
+        "k100": 150,
+        "p100": 8,
+        "c100": 15,
+        "f100": 5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Knoblauch",
+        "g": 6,
+        "k100": 149,
+        "p100": 6.4,
+        "c100": 28,
+        "f100": 0.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Zwiebel",
+        "g": 40,
+        "k100": 40,
+        "p100": 1.1,
+        "c100": 7.6,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Paprikapulver",
+        "g": 2,
+        "k100": 282,
+        "p100": 14,
+        "c100": 19,
+        "f100": 13,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Salz",
+        "g": 0.8,
+        "k100": 0,
+        "p100": 0,
+        "c100": 0,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Nudeln trocken abwiegen und nach Packung garen, etwas Kochwasser auffangen. Zwiebel und Knoblauch sehr fein hacken.",
+      "Zwiebel und Knoblauch mit wenig Kochwasser in einem Topf weich dünsten. Körnigen Frischkäse mit Milch und Hefeflocken glatt pürieren.",
+      "Sauce, Gemüsebrühenpulver und Paprika zugeben und bei niedriger Hitze erwärmen. Käse mit mikrobiellem Lab langsam darin schmelzen lassen; nicht sprudelnd kochen.",
+      "Nudeln unterheben und bei Bedarf mit Kochwasser verdünnen. Mit Salz abschmecken und auf die geplanten Portionen verteilen."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt zwei Referenzportionen. Rohzutaten vor dem Garen wiegen, Konserven abgetropft. Die App verkleinert die Portion bei kleinerem Mahlzeitenbudget.",
+    "hpSource": {
+      "profile": "_aussiefitness",
+      "url": "https://www.instagram.com/_aussiefitness/reel/DRRsuduk0Rk/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Fassung: Vegetarische Gemüsebrühe statt Hühnerbrühe, normales Mehl in der Pasta und zusätzlicher Hüttenkäse; Käse mit mikrobiellem Lab. Die Nährwerte sind aus den hier gespeicherten Zutaten neu berechnet und entsprechen nicht den Original-Makros.",
+      "adaptationRu": "Собственная версия ITOGO: состав, продукты и порция адаптированы; пищевая ценность заново рассчитана по сохранённым ингредиентам и отличается от оригинала.",
+      "originalProtein": 45
+    },
+    "nutritionRevision": "aussie-2026-12-25-v1"
+  },
+  {
+    "n": "Mini-Pistazien-Protein-Cheesecake",
+    "cat": "s",
+    "min": 40,
+    "serv": 4,
+    "base": true,
+    "tags": [
+      "high protein",
+      "aussiefitness",
+      "aussie-neu",
+      "meal prep",
+      "desserts"
+    ],
+    "proteinMeal": "s",
+    "ing": [
+      {
+        "n": "Skyr natur",
+        "g": 480,
+        "k100": 65,
+        "p100": 10.6,
+        "c100": 4.4,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Frischkäse light",
+        "g": 100,
+        "k100": 105,
+        "p100": 8,
+        "c100": 4,
+        "f100": 6,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Ganze Eier",
+        "g": 200,
+        "k100": 143,
+        "p100": 12.6,
+        "c100": 0.7,
+        "f100": 9.5,
+        "u": "g",
+        "c": "Gericht",
+        "por": 50,
+        "pl": "1 Ei"
+      },
+      {
+        "n": "Whey-Casein-Proteinpulver Vanille",
+        "g": 40,
+        "k100": 380,
+        "p100": 78,
+        "c100": 7,
+        "f100": 5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Speisestärke",
+        "g": 20,
+        "k100": 350,
+        "p100": 0.3,
+        "c100": 86,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Pistazienmus, 100 %",
+        "g": 40,
+        "k100": 620,
+        "p100": 21,
+        "c100": 10,
+        "f100": 55,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Pistazienkerne, ungesalzen",
+        "g": 20,
+        "k100": 620,
+        "p100": 21,
+        "c100": 10,
+        "f100": 55,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Weiße Schokolade",
+        "g": 16,
+        "k100": 540,
+        "p100": 6,
+        "c100": 59,
+        "f100": 32,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Erythrit",
+        "g": 32,
+        "k100": 0,
+        "p100": 0,
+        "c100": 0,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Vanille, gemahlen",
+        "g": 1.2,
+        "k100": 288,
+        "p100": 6,
+        "c100": 13,
+        "f100": 7,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Ofen auf 165 °C Ober-/Unterhitze vorheizen. Ganze Eier mit Skyr, Frischkäse, Stärke, Erythrit, Vanille und Whey-Casein-Mischung glatt verrühren. Reines Whey ist für diese Textur nicht vorgesehen.",
+      "Pistazienmus unterrühren und auf einzelne backfeste Förmchen verteilen. Pro Referenzportion ein Förmchen füllen. Eine Schale Wasser auf die untere Ofenschiene stellen.",
+      "Etwa 25–35 Minuten backen, bis die Ränder fest und die Mitte gestockt ist. Abkühlen lassen und mindestens zwei Stunden kalt stellen.",
+      "Weiße Schokolade vorsichtig schmelzen und sparsam darüberträufeln. Mit den abgewogenen Pistazien bestreuen. Ein Mini-Kuchen ist eine Dessertportion."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt vier einzelne Mini-Cheesecakes. Ein Mini-Kuchen ist eine Referenzportion und enthält ein ganzes Ei. Das ist ein Dessert, kein Hauptgericht und keine 60-g-Eiweiß-Portion.",
+    "hpSource": {
+      "profile": "_aussiefitness",
+      "url": "https://www.instagram.com/_aussiefitness/reel/DYPT86yTI4X/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Fassung: Vier Mini-Kuchen mit je einem ganzen Ei; Skyr statt Markenjoghurt und reines Pistazienmus statt gezuckertem Aufstrich. Die Nährwerte sind aus den hier gespeicherten Zutaten neu berechnet und entsprechen nicht den Original-Makros.",
+      "adaptationRu": "Собственная версия ITOGO: состав, продукты и порция адаптированы; пищевая ценность заново рассчитана по сохранённым ингредиентам и отличается от оригинала.",
+      "originalProtein": 31.5
+    },
+    "nutritionRevision": "aussie-2026-12-25-v1",
+    "waitMin": 120
+  },
+  {
+    "n": "Mini-Heidelbeer-Cheesecake mit weißer Schokolade",
+    "cat": "s",
+    "min": 40,
+    "serv": 4,
+    "base": true,
+    "tags": [
+      "high protein",
+      "aussiefitness",
+      "aussie-neu",
+      "meal prep",
+      "desserts"
+    ],
+    "proteinMeal": "s",
+    "ing": [
+      {
+        "n": "Skyr natur",
+        "g": 600,
+        "k100": 65,
+        "p100": 10.6,
+        "c100": 4.4,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Frischkäse light",
+        "g": 100,
+        "k100": 105,
+        "p100": 8,
+        "c100": 4,
+        "f100": 6,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Ganze Eier",
+        "g": 200,
+        "k100": 143,
+        "p100": 12.6,
+        "c100": 0.7,
+        "f100": 9.5,
+        "u": "g",
+        "c": "Gericht",
+        "por": 50,
+        "pl": "1 Ei"
+      },
+      {
+        "n": "Heidelbeeren",
+        "g": 280,
+        "k100": 45,
+        "p100": 0.7,
+        "c100": 7.5,
+        "f100": 0.6,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Speisestärke",
+        "g": 24,
+        "k100": 350,
+        "p100": 0.3,
+        "c100": 86,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Honig",
+        "g": 16,
+        "k100": 304,
+        "p100": 0.3,
+        "c100": 82,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Weiße Schokolade",
+        "g": 20,
+        "k100": 540,
+        "p100": 6,
+        "c100": 59,
+        "f100": 32,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Biscoff Karamellgebäck",
+        "g": 16,
+        "k100": 484,
+        "p100": 4.9,
+        "c100": 72.6,
+        "f100": 19,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Erythrit",
+        "g": 32,
+        "k100": 0,
+        "p100": 0,
+        "c100": 0,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Zitronensaft",
+        "g": 20,
+        "k100": 22,
+        "p100": 0.4,
+        "c100": 2.5,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Vanille, gemahlen",
+        "g": 1.2,
+        "k100": 288,
+        "p100": 6,
+        "c100": 13,
+        "f100": 7,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Ofen auf 165 °C Ober-/Unterhitze vorheizen. Skyr, Frischkäse, ganze Eier, zwei Drittel der Stärke, Honig, die Hälfte des Erythrits und Vanille glatt verrühren.",
+      "Auf einzelne backfeste Förmchen verteilen. Eine Schale Wasser auf die untere Schiene stellen. Mini-Kuchen etwa 25–35 Minuten backen, bis die Mitte gestockt ist, dann abkühlen lassen.",
+      "Heidelbeeren mit Zitronensaft und restlichem Erythrit kurz köcheln. Übrige Stärke mit kaltem Wasser verrühren und die Beeren damit leicht binden. Abkühlen lassen.",
+      "Beerensauce auf den Kuchen verteilen, geschmolzene weiße Schokolade darübergeben und Keksbrösel aufstreuen. Mindestens zwei Stunden kalt stellen; ein Förmchen ist eine Dessertportion."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt vier einzelne Mini-Cheesecakes. Ein Mini-Kuchen ist eine Referenzportion und enthält ein ganzes Ei. Das ist ein Dessert, kein Hauptgericht und keine 60-g-Eiweiß-Portion.",
+    "hpSource": {
+      "profile": "_aussiefitness",
+      "url": "https://www.instagram.com/_aussiefitness/reel/DXrO-tYk9A2/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Fassung: Vier Mini-Kuchen mit je einem ganzen Ei, Skyr statt Markenjoghurt, kleinere Schokoladen- und Keksauflage. Die Nährwerte sind aus den hier gespeicherten Zutaten neu berechnet und entsprechen nicht den Original-Makros.",
+      "adaptationRu": "Собственная версия ITOGO: состав, продукты и порция адаптированы; пищевая ценность заново рассчитана по сохранённым ингредиентам и отличается от оригинала.",
+      "originalProtein": 23.5
+    },
+    "nutritionRevision": "aussie-2026-12-25-v1",
+    "waitMin": 120
+  },
+  {
+    "n": "Mini-Biscoff-Protein-Cheesecake",
+    "cat": "s",
+    "min": 40,
+    "serv": 4,
+    "base": true,
+    "tags": [
+      "high protein",
+      "aussiefitness",
+      "aussie-neu",
+      "meal prep",
+      "desserts"
+    ],
+    "proteinMeal": "s",
+    "ing": [
+      {
+        "n": "Skyr natur",
+        "g": 480,
+        "k100": 65,
+        "p100": 10.6,
+        "c100": 4.4,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Frischkäse light",
+        "g": 100,
+        "k100": 105,
+        "p100": 8,
+        "c100": 4,
+        "f100": 6,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Ganze Eier",
+        "g": 200,
+        "k100": 143,
+        "p100": 12.6,
+        "c100": 0.7,
+        "f100": 9.5,
+        "u": "g",
+        "c": "Gericht",
+        "por": 50,
+        "pl": "1 Ei"
+      },
+      {
+        "n": "Speisestärke",
+        "g": 20,
+        "k100": 350,
+        "p100": 0.3,
+        "c100": 86,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Milch 1,5 %",
+        "g": 100,
+        "k100": 47,
+        "p100": 3.4,
+        "c100": 4.9,
+        "f100": 1.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Biscoff Brotaufstrich",
+        "g": 48,
+        "k100": 584,
+        "p100": 2.9,
+        "c100": 57,
+        "f100": 38.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Biscoff Karamellgebäck",
+        "g": 16,
+        "k100": 484,
+        "p100": 4.9,
+        "c100": 72.6,
+        "f100": 19,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Erythrit",
+        "g": 32,
+        "k100": 0,
+        "p100": 0,
+        "c100": 0,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Vanille, gemahlen",
+        "g": 1.2,
+        "k100": 288,
+        "p100": 6,
+        "c100": 13,
+        "f100": 7,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Ofen auf 165 °C Ober-/Unterhitze vorheizen. Skyr, Frischkäse, ganze Eier, Stärke, Erythrit und Vanille glatt verrühren.",
+      "Auf einzelne backfeste Förmchen verteilen. Eine Schale Wasser auf die untere Schiene stellen. Etwa 25–35 Minuten backen, bis die Mitte gestockt ist. Abkühlen lassen.",
+      "Biscoff-Aufstrich mit der abgewogenen Milch bei niedriger Hitze glattrühren. Nur kurz erwärmen und dann abkühlen lassen.",
+      "Kuchen mit Sauce und Keksbröseln belegen. Mindestens zwei Stunden kalt stellen. Ein Mini-Kuchen ist eine Dessertportion; die ganze Form ist keine Einzelportion."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt vier einzelne Mini-Cheesecakes. Ein Mini-Kuchen ist eine Referenzportion und enthält ein ganzes Ei. Das ist ein Dessert, kein Hauptgericht und keine 60-g-Eiweiß-Portion.",
+    "hpSource": {
+      "profile": "_aussiefitness",
+      "url": "https://www.instagram.com/_aussiefitness/reel/DWjE3HiE4QJ/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Fassung: Vier Mini-Kuchen mit je einem ganzen Ei; Skyr, weniger Biscoff und fest gespeicherte deutsche Produktwerte. Die Nährwerte sind aus den hier gespeicherten Zutaten neu berechnet und entsprechen nicht den Original-Makros.",
+      "adaptationRu": "Собственная версия ITOGO: состав, продукты и порция адаптированы; пищевая ценность заново рассчитана по сохранённым ингредиентам и отличается от оригинала.",
+      "originalProtein": 20.5
+    },
+    "nutritionRevision": "aussie-2026-12-25-v1",
+    "waitMin": 120
+  },
+  {
+    "n": "Weiche Biscoff-Protein-Cookies mit Skyr",
+    "cat": "s",
+    "min": 40,
+    "serv": 4,
+    "base": true,
+    "tags": [
+      "high protein",
+      "aussiefitness",
+      "aussie-neu",
+      "meal prep",
+      "desserts"
+    ],
+    "proteinMeal": "s",
+    "ing": [
+      {
+        "n": "Weizenmehl Type 405",
+        "g": 40,
+        "k100": 348,
+        "p100": 10,
+        "c100": 72,
+        "f100": 1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Kokosmehl",
+        "g": 32,
+        "k100": 350,
+        "p100": 18,
+        "c100": 18,
+        "f100": 12,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Whey-Casein-Proteinpulver Vanille",
+        "g": 60,
+        "k100": 380,
+        "p100": 78,
+        "c100": 7,
+        "f100": 5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Ganze Eier",
+        "g": 200,
+        "k100": 143,
+        "p100": 12.6,
+        "c100": 0.7,
+        "f100": 9.5,
+        "u": "g",
+        "c": "Gericht",
+        "por": 50,
+        "pl": "1 Ei"
+      },
+      {
+        "n": "Skyr natur",
+        "g": 400,
+        "k100": 65,
+        "p100": 10.6,
+        "c100": 4.4,
+        "f100": 0.2,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Milch 1,5 %",
+        "g": 20,
+        "k100": 47,
+        "p100": 3.4,
+        "c100": 4.9,
+        "f100": 1.5,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Kürbis, roh",
+        "g": 100,
+        "k100": 26,
+        "p100": 1,
+        "c100": 4.6,
+        "f100": 0.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Biscoff Brotaufstrich",
+        "g": 32,
+        "k100": 584,
+        "p100": 2.9,
+        "c100": 57,
+        "f100": 38.1,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Biscoff Karamellgebäck",
+        "g": 12,
+        "k100": 484,
+        "p100": 4.9,
+        "c100": 72.6,
+        "f100": 19,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Erythrit",
+        "g": 28,
+        "k100": 0,
+        "p100": 0,
+        "c100": 0,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Backpulver",
+        "g": 4,
+        "k100": 100,
+        "p100": 0,
+        "c100": 25,
+        "f100": 0,
+        "u": "g",
+        "c": "Gericht"
+      },
+      {
+        "n": "Vanille, gemahlen",
+        "g": 1.2,
+        "k100": 288,
+        "p100": 6,
+        "c100": 13,
+        "f100": 7,
+        "u": "g",
+        "c": "Gericht"
+      }
+    ],
+    "steps": [
+      "Kürbis roh abwiegen, klein würfeln und mit wenig Wasser weich garen. Abgießen, fein zerdrücken und abkühlen lassen. Ofen auf 175 °C Ober-/Unterhitze vorheizen.",
+      "Mehl, Kokosmehl, Whey-Casein-Mischung, Backpulver und Erythrit mischen. Ganze Eier, die Hälfte des Skyrs, Milch, Vanille und Kürbis zugeben. Zu einem sehr dicken, weichen Teig verrühren.",
+      "Pro Referenzportion zwei kleine Häufchen auf Backpapier setzen und flach drücken. Etwa 16–20 Minuten backen, bis die Mitte gestockt ist. Vollständig abkühlen lassen.",
+      "Restlichen Skyr als Creme daraufgeben, mit leicht erwärmtem Biscoff und Keksbröseln abschließen. Zwei weiche Cookies sind eine Dessertportion. Mit Creme belegt gekühlt aufbewahren."
+    ],
+    "cmode": {},
+    "intro": "Der Grundansatz ergibt acht kleine, weiche Cookies. Zwei Stück sind eine Dessertportion und enthalten zusammen ein ganzes Ei. Die Creme ist mitberechnet.",
+    "hpSource": {
+      "profile": "_aussiefitness",
+      "url": "https://www.instagram.com/_aussiefitness/reel/DUk20z9EzkA/",
+      "checked": "2026-12-25",
+      "adaptation": "Eigene ITOGO-Fassung: Acht kleinere Cookies statt vier großer, je Referenzportion ein ganzes Ei; Skyr statt Markenjoghurt und keine Schlagsahne. Die Nährwerte sind aus den hier gespeicherten Zutaten neu berechnet und entsprechen nicht den Original-Makros.",
+      "adaptationRu": "Собственная версия ITOGO: состав, продукты и порция адаптированы; пищевая ценность заново рассчитана по сохранённым ингредиентам и отличается от оригинала.",
+      "originalProtein": 27
+    },
+    "nutritionRevision": "aussie-2026-12-25-v1"
+  }
+]

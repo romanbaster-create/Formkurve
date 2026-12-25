@@ -2,7 +2,7 @@ const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/st
 const root=fs.existsSync('app/index.html')?'app/':'';
 const html=fs.readFileSync(root+'index.html','utf8');
 function catalogue(name){const prefix='const '+name+' = ';const start=html.indexOf(prefix)+prefix.length;assert(start>=prefix.length,name);const end=html.indexOf(';\n',start);return JSON.parse(html.slice(start,end));}
-const fixtures=Object.fromEntries(['HIGH_PROTEIN_COLLECTION','HIGH_PROTEIN_MORE','PROTEIN_RECIPES','MENU_RECIPES'].map(n=>[n,catalogue(n)]));
+const fixtures=Object.fromEntries(['HIGH_PROTEIN_COLLECTION','HIGH_PROTEIN_MORE','AUSSIE_RECIPES','PROTEIN_RECIPES','MENU_RECIPES'].map(n=>[n,catalogue(n)]));
 function fn(name){const start=html.indexOf(`function ${name}(`);assert(start>=0,name);const tail=html.slice(start);const m=/\n(?=(?:async )?function |const |let |\/\*|\/\/)/.exec(tail);return m?tail.slice(0,m.index):tail;}
 const ctx={assert,console,fixtures};vm.createContext(ctx);
 let code=`
@@ -15,7 +15,7 @@ const allRecipes=()=>recipes;const kitLive=()=>Object.values(K.plan).filter(x=>!
 const kitRO=()=>false,kitId=()=>String(++seq),kitPut=(col,row)=>{K.plan[row.id]={...row,t:seq,by:P().person};};
 const entryVals=e=>({k:e.g*e.k100/100,p:e.g*e.p100/100,c:e.g*e.c100/100,f:e.g*e.f100/100});
 const mealKcalGoal=(k,m)=>Math.round(k*MEAL_SHARE[m]/10)*10;
-let recipes=[...fixtures.HIGH_PROTEIN_COLLECTION,...fixtures.HIGH_PROTEIN_MORE,...fixtures.MENU_RECIPES,...fixtures.PROTEIN_RECIPES];
+let recipes=[...fixtures.HIGH_PROTEIN_COLLECTION,...fixtures.HIGH_PROTEIN_MORE,...fixtures.AUSSIE_RECIPES,...fixtures.MENU_RECIPES,...fixtures.PROTEIN_RECIPES];
 `;
 for(const name of ['recTotals','foodTotals','mealBudget','planRecipe','planBatch','recipeCourse','planCourse','recipePlanAt','mealPlanAmounts','plannedKcal','normalPortionKcal','pendingNutrition','unplannedMealAvailable','mealPlanningState','scaledMealPart','mealCombinationOptions','combinationPlanRows','saveMealCombination'])code+='\n'+fn(name);
 vm.runInContext(code,ctx);
